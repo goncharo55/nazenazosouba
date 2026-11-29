@@ -353,6 +353,11 @@ def format_jp_date(iso_date: str) -> str:
 SITE_PUBLIC_URL = "https://nazenazo-souba.com"  # SITE_ROOTと連結してcanonical URLを作る
 
 
+def _extra_css() -> str:
+    import calendar_view  # 循環importを避けるため呼び出し時に読む
+    return visuals.CSS + calendar_view.CSS
+
+
 def page_shell(title: str, body: str, description: str = "", standalone: bool = False,
                 canonical_path: str | None = None, page_type: str = "website",
                 published_date: str | None = None, extra_head: str = "") -> str:
@@ -365,7 +370,7 @@ def page_shell(title: str, body: str, description: str = "", standalone: bool = 
         return f"""<title>{esc(title)}</title>
 <style>
 {FONT_CSS}
-{BASE_CSS}{visuals.CSS}
+{BASE_CSS}{_extra_css()}
 </style>
 <div class="wrap">
 {body}
@@ -422,7 +427,7 @@ def page_shell(title: str, body: str, description: str = "", standalone: bool = 
   <link rel="preload" href="{SITE_ROOT}/fonts/ibmplexsans-var.woff2" as="font" type="font/woff2" crossorigin>
   {head_extra}{seo_tags}<style>
 {FONT_CSS_EXT}
-{BASE_CSS}{visuals.CSS}
+{BASE_CSS}{_extra_css()}
   </style>
 </head>
 <body>
@@ -439,6 +444,7 @@ def site_links() -> str:
     """全ページの一番下に出す共通リンク（サイトについて・お問い合わせ・プライバシーポリシーなど）。"""
     links = [("サイトについて", f"{SITE_ROOT}/about.html"), ("お問い合わせ", f"{SITE_ROOT}/contact.html"),
              ("プライバシーポリシー・免責事項", privacy_url()), ("過去の記事一覧", archive_url()),
+             ("経済カレンダー", f"{SITE_ROOT}/calendar.html"),
              ("金融用語辞典", glossary_url())]
     html = " ／ ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in links)
     if YOUTUBE_URL:
@@ -456,6 +462,8 @@ def masthead(date_label: str, archive_url: str | None = None, glossary_url: str 
         nav_links.append(f'<a href="{esc(archive_url)}">過去の記事一覧</a>')
     if glossary_url and page != "glossary":
         nav_links.append(f'<a href="{esc(glossary_url)}">金融用語辞典</a>')
+    if page != "calendar":
+        nav_links.append(f'<a href="{esc(SITE_ROOT)}/calendar.html">経済カレンダー</a>')
     if page != "practice" and (Path(__file__).parent / "data" / "practice").exists():
         nav_links.append(f'<a href="{esc(SITE_ROOT)}/practice/">今週の実践</a>')
     nav_line = f'<div class="archive-link">{" ／ ".join(nav_links)}</div>' if nav_links else ""
@@ -671,6 +679,10 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
     movers_html = "\n      ".join(render_movers_panel(p) for p in movers_panels.values())
     quiz_html = render_quiz(edition.get("quiz"), shuffle_seed=edition["edition_date"])
 
+    upcoming_widget = ""
+    if as_index:
+        import calendar_view
+        upcoming_widget = calendar_view.upcoming_html()
     body = f"""
   {masthead(date_label, a_url, g_url, page="edition")}
   {crumb_html}{intro_html}
@@ -683,6 +695,7 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
       {tags_html}
     </div>
     {visuals.weather_html(edition)}
+    {upcoming_widget if as_index else ""}
     {visuals.talk_html(edition)}
     <div class="summary-box">
       <h2>3行まとめ</h2>

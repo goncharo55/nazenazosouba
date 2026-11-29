@@ -325,6 +325,78 @@
   .quiz-react .quiz-verdict { margin:0; font-size:16px; }
   @media (max-width: 560px) { .quiz-ava { width:68px; flex-basis:68px; } }
 
+  /* ---- 経済カレンダー ---- */
+  :root { --c-cb:#2B6CB0; --c-us:#B7791F; --c-jp:#2F855A; --c-mk:#718096; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-cb:#6FA0D6; --c-us:#E0A44A; --c-jp:#5DB98A; --c-mk:#9AA8B8; } }
+  :root[data-theme="dark"] { --c-cb:#6FA0D6; --c-us:#E0A44A; --c-jp:#5DB98A; --c-mk:#9AA8B8; }
+  .cat-cb { --c: var(--c-cb); } .cat-us { --c: var(--c-us); } .cat-jp { --c: var(--c-jp); } .cat-mk { --c: var(--c-mk); }
+  .cal-tools { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin-top:14px; }
+  .legend { display:flex; flex-wrap:wrap; gap:8px; }
+  .legend-btn { font:inherit; font-size:13px; border:1.5px solid var(--c); color: var(--c); background: transparent; border-radius:999px;
+    padding:5px 13px; cursor:pointer; }
+  .legend-btn.on { background: var(--c); color:#fff; }
+  .ics-link { font-size:13px; }
+  .cal-month { margin: 34px 0; }
+  .cal-month h2 { font-family:'Newsreader','Yu Mincho','Hiragino Mincho ProN',serif; font-size:24px; margin:0 0 12px; }
+  .cal-grid { border:1px solid var(--line); border-radius:12px; overflow:hidden; background: var(--surface); }
+  .cal-head, .cal-body { display:grid; grid-template-columns: repeat(7, minmax(0,1fr)); }
+  .cal-dow { text-align:center; font-size:12px; padding:6px 0; background: var(--surface-2); color: var(--ink-soft); border-bottom:1px solid var(--line); }
+  .cal-dow.sun, .cal-day-sun { color: var(--up); } .cal-dow.sat { color: var(--down); }
+  .cal-cell { min-height:92px; padding:4px 5px 6px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; }
+  .cal-cell:nth-child(7n) { border-right:none; }
+  .cal-out { background: var(--surface-2); opacity:.45; }
+  .cal-day { font-family:'IBM Plex Mono',monospace; font-size:12.5px; color: var(--ink-soft); }
+  .cal-cell.sun .cal-day { color: var(--up); } .cal-cell.sat .cal-day { color: var(--down); }
+  .cal-cell.past { opacity:.55; }
+  .cal-cell.today { background: color-mix(in srgb, var(--brand) 9%, var(--surface)); box-shadow: inset 0 0 0 2px var(--brand); opacity:1; }
+  .chips { display:flex; flex-direction:column; gap:3px; margin-top:3px; }
+  .chip { display:block; font-size:11px; line-height:1.35; padding:1px 5px; border-radius:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+    color:#fff; background: var(--c); }
+  .chip.imp-2 { background: color-mix(in srgb, var(--c) 18%, var(--surface)); color: var(--ink); border-left:3px solid var(--c); }
+  .chip.imp-1 { background: transparent; color: var(--ink-soft); border-left:3px solid var(--c); }
+  .dots { display:none; gap:3px; margin-top:4px; flex-wrap:wrap; }
+  .dot { width:7px; height:7px; border-radius:50%; background: var(--c); display:inline-block; }
+  .ev-details { margin-top:14px; }
+  .ev-details summary { cursor:pointer; font-size:14px; color: var(--brand); padding:6px 0; }
+  .ev-list { list-style:none; margin:6px 0 0; padding:0; }
+  .ev-row { display:grid; grid-template-columns: 112px minmax(0,1fr); gap:14px; padding:12px 0; border-top:1px solid var(--line); }
+  .ev-row.past { opacity:.55; }
+  .ev-date { display:block; font-weight:600; font-size:15px; } .ev-date.sun { color: var(--up); } .ev-date.sat { color: var(--down); }
+  .ev-time { display:block; font-size:12px; color: var(--ink-faint); margin-top:2px; }
+  .ev-title { margin:0; font-weight:600; font-size:15.5px; line-height:1.55; }
+  .ev-cat { display:inline-block; font-size:11px; font-weight:500; color:#fff; background: var(--c); border-radius:4px; padding:0 6px; margin-right:8px; vertical-align:1px; }
+  .ev-star { margin-left:8px; color:#E0A12B; font-size:12.5px; letter-spacing:.05em; }
+  .ev-note { margin:2px 0 0; font-size:13.5px; color: var(--ink-soft); line-height:1.6; }
+  .ev-src { margin:3px 0 0; font-size:11.5px; color: var(--ink-faint); } .ev-src a { color: var(--ink-faint); }
+  .cal-note { margin: 40px 0; background: var(--surface-2); border-radius:10px; padding:18px 22px; font-size:14px; }
+  .cal-note h2 { font-size:15px; margin:0 0 8px; } .cal-note ul { margin:0; padding-left:1.2em; } .cal-note li { margin-bottom:6px; }
+  @media (max-width: 640px) {
+    .cal-cell { min-height:52px; padding:3px 3px 4px; }
+    .chips { display:none; } .dots { display:flex; }
+    .cal-day { font-size:12px; }
+    .ev-row { grid-template-columns: 1fr; gap:4px; padding:11px 0; }
+    .ev-when { display:flex; gap:10px; align-items:baseline; }
+  }
+
+  /* ---- トップの「これからの主要イベント」 ---- */
+  .upcoming { margin: 0 0 22px; background: var(--surface); border:1px solid var(--line); border-radius:14px; padding:14px 18px 8px; }
+  .up-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:4px; flex-wrap:wrap; }
+  .up-label { font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em; color: var(--brand); margin:0; }
+  .up-more { font-size:13px; }
+  .up-list { list-style:none; margin:0; padding:0; }
+  .up-row { display:grid; grid-template-columns: 78px 52px minmax(0,1fr) auto auto; gap:10px; align-items:baseline; padding:8px 0; border-top:1px solid var(--line); font-size:14.5px; }
+  .up-row:first-child { border-top:none; }
+  .up-date { font-family:'IBM Plex Mono',monospace; font-size:13px; font-weight:600; }
+  .up-when { font-size:11.5px; color: var(--ink-faint); }
+  .up-title { font-weight:600; border-left:3px solid var(--c); padding-left:8px; min-width:0; }
+  .up-long { font-weight:400; font-size:12.5px; color: var(--ink-soft); }
+  .up-time { font-size:12px; color: var(--ink-faint); white-space:nowrap; }
+  .up-star { color:#E0A12B; font-size:12px; white-space:nowrap; }
+  @media (max-width: 560px) {
+    .up-row { grid-template-columns: 70px minmax(0,1fr) auto; row-gap:0; }
+    .up-when { display:none; } .up-long { display:none; } .up-time { display:none; }
+  }
+
   </style>
 </head>
 <body>
@@ -339,7 +411,7 @@
       </div>
       <div class="masthead-meta">
         2026年10月14日号
-        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/practice/">今週の実践</a></div>
+        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/practice/">今週の実践</a></div>
       </div>
     </div>
   </header>
@@ -357,6 +429,7 @@
       <a class="tag" href="/archive.html?tag=%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E6%88%A6%E4%BA%89">#メモリー戦争</a>
     </div>
     <div class="wx-row" aria-label="きょうの相場の天気"><div class="wx wx-cloud"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M14 36a8 8 0 0 1-.9-15.9A10.5 10.5 0 0 1 33.4 17 9 9 0 0 1 34 36z" fill="#B7C3CF"/></svg><div class="wx-txt"><span class="wx-label">日本株</span><span class="wx-name">くもり</span><span class="wx-pct">-0.05%</span></div></div><div class="wx wx-cloud"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M14 36a8 8 0 0 1-.9-15.9A10.5 10.5 0 0 1 33.4 17 9 9 0 0 1 34 36z" fill="#B7C3CF"/></svg><div class="wx-txt"><span class="wx-label">米国株</span><span class="wx-name">くもり</span><span class="wx-pct">-0.02%</span></div></div><div class="wx wx-cloud"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><path d="M14 36a8 8 0 0 1-.9-15.9A10.5 10.5 0 0 1 33.4 17 9 9 0 0 1 34 36z" fill="#B7C3CF"/></svg><div class="wx-txt"><span class="wx-label">半導体</span><span class="wx-name">くもり</span><span class="wx-pct">-0.23%</span></div></div></div>
+    
     <section class="talk" aria-label="きょうのひとこと"><p class="talk-label">きょうのひとこと</p><div class="talk-row talk-zunda"><div class="av av-zunda"><img class="av-closed" src="/img/chara/zunda_normal_closed.webp" alt="ずんだもん" width="150" height="125" loading="lazy" decoding="async"><img class="av-open" src="/img/chara/zunda_normal_open.webp" alt="" aria-hidden="true" width="150" height="125" loading="lazy" decoding="async"></div><div class="bubble"><span class="who">ずんだもん</span><p>日経平均は<span class="num">67,744円</span>で、ほとんど動かなかったのだ。</p></div></div><div class="talk-row talk-metan"><div class="av av-metan"><img class="av-closed" src="/img/chara/metan_think_closed.webp" alt="四国めたん" width="150" height="115" loading="lazy" decoding="async"><img class="av-open" src="/img/chara/metan_think_open.webp" alt="" aria-hidden="true" width="150" height="115" loading="lazy" decoding="async"></div><div class="bubble"><span class="who">めたん</span><p>指標でいちばん大きく動いたのはビットコインで、<span class="num">1.84%</span>下がったわ。 アメリカのS&amp;P500は前の日にほとんど動かなかったわ。</p></div></div><div class="talk-row talk-zunda"><div class="av av-zunda"><img class="av-closed" src="/img/chara/zunda_trouble_closed.webp" alt="ずんだもん" width="150" height="125" loading="lazy" decoding="async"><img class="av-open" src="/img/chara/zunda_trouble_open.webp" alt="" aria-hidden="true" width="150" height="125" loading="lazy" decoding="async"></div><div class="bubble"><span class="who">ずんだもん</span><p>個別ではマイクロン・テクノロジーが<span class="num">3.62%</span>下がったのだ。中国CXMTの新製品報道を受けたメモリー株全般への警戒感から、メモリーチップ関連銘柄がまとまって売られた一角。</p></div></div><div class="talk-row talk-metan"><div class="av av-metan"><img class="av-closed" src="/img/chara/metan_think_closed.webp" alt="四国めたん" width="150" height="115" loading="lazy" decoding="async"><img class="av-open" src="/img/chara/metan_think_open.webp" alt="" aria-hidden="true" width="150" height="115" loading="lazy" decoding="async"></div><div class="bubble"><span class="who">めたん</span><p>きょうの用語は「日経平均とTOPIXは、なぜ同じ日に反対方向へ動くのか」よ。13日の東京市場では、日経平均が1.82%下げた一方でTOPIXは0.14%上げたのよ。</p></div></div><div class="talk-row talk-zunda"><div class="av av-zunda"><img class="av-closed" src="/img/chara/zunda_happy_closed.webp" alt="ずんだもん" width="150" height="125" loading="lazy" decoding="async"><img class="av-open" src="/img/chara/zunda_happy_open.webp" alt="" aria-hidden="true" width="150" height="125" loading="lazy" decoding="async"></div><div class="bubble"><span class="who">ずんだもん</span><p>最後に<a href="#quiz">なぞなぞクイズ</a>があるのだ。めたんが問題を出すのだ！</p></div></div><p class="talk-credit">キャラクター：VOICEVOX:ずんだもん／VOICEVOX:四国めたん（立ち絵：坂本アヒル様）</p></section>
     <div class="summary-box">
       <h2>3行まとめ</h2>
@@ -578,7 +651,7 @@
       ／ <a href="/privacy.html">プライバシーポリシー</a></p>
   </footer>
 
-<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
+<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
 </div>
 </body>
 </html>

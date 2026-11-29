@@ -97,6 +97,20 @@ def main():
             for f in src_dir.glob("*.webp"):
                 shutil.copyfile(f, dst / f.name)
 
+    # 経済カレンダー（予定は events.py：公式サイトで確認した日付だけ）
+    import calendar_view
+    import events
+    errs = events.check()
+    if errs:
+        raise SystemExit("events.py の検査に失敗: " + " / ".join(errs))
+    warn = events.horizon_warning()
+    if warn:
+        print("WARNING:", warn)
+    (DOCS / "calendar.html").write_text(calendar_view.calendar_page_html(), encoding="utf-8")
+    (DOCS / "calendar.ics").write_text(events.to_ics(), encoding="utf-8", newline="")
+    print("wrote", DOCS / "calendar.html", "and calendar.ics")
+    info_urls = list(info_urls) + [render.SITE_PUBLIC_URL + "/calendar.html"]
+
     thin = {t["term"] for t in terms if render.is_thin_term(t, render.find_related_editions(t["term"], all_editions))}
     build_sitemap(editions_meta, latest_date, [t for t in terms if t["term"] not in thin], practice_urls, info_urls)
     build_robots()
