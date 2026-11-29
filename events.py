@@ -1,7 +1,7 @@
 """主要イベントカレンダーのデータ。**日付は公式サイトで確認したものだけ**を載せる（確認日: 2026-11-29）。
 
 日付はすべて日本時間(JST)。米国の指標・会合は、日本では夜〜翌早朝に出るので、日本時間の日付で載せ、米国の日付は note に書く。
-確認できていない予定（日銀短観・米GDP・PCEなど）は載せない。足すときは、公式の予定表を見て、source_url と一緒に追加する。
+確認できていない予定（米GDP・PCEなど）は載せない。足すときは、公式の予定表を見て、source_url と一緒に追加する。
 
 イベント: {date, time, title, short, category, importance, note, source, source_url}
   category   : cb(中央銀行) / us(米国の指標) / jp(日本の指標) / mk(市場の休みなど)
@@ -26,6 +26,7 @@ SRC = {
     "cpi": ("米労働省(BLS)", "https://www.bls.gov/schedule/news_release/cpi.htm"),
     "jcpi": ("総務省統計局（e-Stat）", "https://www.e-stat.go.jp/release-calendar/statistics/00200573"),
     "gdp": ("内閣府（e-Stat）", "https://www.e-stat.go.jp/release-calendar/statistics/00100409"),
+    "tankan": ("日本銀行（統計データの公表・掲載予定）", "https://www.boj.or.jp/statistics/outline/index.htm"),
     "jpx": ("日本取引所グループ", "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"),
     "sq": ("日本取引所グループ（大阪取引所のルール：第2金曜日）", "https://www.jpx.co.jp/derivatives/rules/last-trading-day/index.html"),
     "nyse": ("NYSE", "https://www.nyse.com/trade/hours-calendars"),
@@ -70,6 +71,8 @@ for d, ref, jst in [("2026-12-10", "11月分", "22:30"), ("2027-01-13", "12月�
     _add(d, f"米消費者物価指数 CPI（{ref}）", "米CPI", "us", 3, "cpi", jst, "米国のインフレ（物価）の代表的な指標。米国も同じ日付")
 
 # ---- 日本の指標
+_add("2026-12-14", "日銀短観（12月調査）", "日銀短観", "jp", 3, "tankan", "08:50",
+     "企業の景況感を調べる日銀の調査。大企業・製造業の業況判断DIなどが注目される。次回（3月調査）は2027/4/1")
 _add("2026-12-08", "日本のGDP 2次速報（7〜9月期）", "日本GDP", "jp", 2, "gdp", "08:50")
 _add("2027-02-15", "日本のGDP 1次速報（10〜12月期）", "日本GDP", "jp", 2, "gdp", "08:50")
 _add("2027-03-09", "日本のGDP 2次速報（10〜12月期）", "日本GDP", "jp", 2, "gdp", "08:50")
@@ -135,7 +138,7 @@ def check() -> list[str]:
         wd = d.weekday()
         if e["short"] == "米雇用統計" and wd != 4:
             errs.append(f"米雇用統計が金曜でない: {e['date']}")
-        if e["short"] in ("日銀会合", "全国CPI", "東京CPI", "日本GDP") and wd >= 5:
+        if e["short"] in ("日銀会合", "全国CPI", "東京CPI", "日本GDP", "日銀短観") and wd >= 5:
             errs.append(f"日本の予定が土日: {e['date']} {e['title']}")
         if e["short"] in ("日銀会合", "全国CPI", "東京CPI", "日本GDP", "SQ", "メジャーSQ", "FOMC", "ECB") and e["date"] in TSE_HOLIDAYS \
                 and e["short"] not in ("FOMC", "ECB"):
