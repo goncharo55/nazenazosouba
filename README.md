@@ -367,3 +367,16 @@
 - 予定の最終日（`HORIZON_END`）まで45日を切ると、ビルド時に WARNING が出る → 公式の予定表（FRB・日銀・BLS・e-Stat・JPX・ECB・NYSE）を開いて延長する。**毎日のルーティンでこの WARNING を見たら、ユーザーに PushNotification で知らせる**。
 - `docs/calendar.ics` も同時に作られる（カレンダーアプリに取り込める）。
 
+## 含み損メーター（/underwater.html）— `underwater.py` / `underwater_view.py`
+
+日経225の保有株のうち、何割が含み損か（**推定**）。毎日の出来高と値幅から「誰がいくらで買ったか」の分布を作り（チップ分布）、きょうの株価より高い価格で買った分を含み損とみなす。時価総額で重みづけ。
+- データ：`python underwater.py`（無料。yfinanceのみ・約30秒）→ `data/underwater_latest.json`（最新値・1年分の推移・全銘柄）、`data/underwater_alerts.json`（大きく動いた日の記録。一度書いた日は書き換えない）、`data/underwater_shares.json`（発行済株式数のキャッシュ、30日で更新）。
+- 毎日の更新：GitHub Actions `market-data.yml` が、市場データ取得のあとに `python underwater.py --date <日>` を実行して、data/underwater_*.json をコミットする（失敗しても市場データは止めない）。
+- 「大きく動いた日」＝前日比 ±5ポイント以上、または過去1年の最高/最低を更新した日（`data/underwater_latest.json` の `alert` が null でない日）。
+- **記事での扱い（毎日の記事ルーティン）**：`alert` があるときは、日本市場のセクションに**1段落**で触れる。
+  - 数字は `data/underwater_latest.json` の値だけ（きょうの割合 `under_cap_weighted`、前日比 `alert.delta_pt`、1年の最高・最低は `series`）。必ず「推定」と書き、ページ（/underwater.html）に誘導してよい。
+  - 求め方や取得の事情は書かない（「出来高から推定」程度まで）。株価が大きく動いた理由と関連づけて書く（例：日経平均が急落した日に含み損が増えた、など）。
+  - `verify_edition.py` が、最新日の記事の「含み損」の%・ポイントを latest.json と照合する。
+- トップの「きょうのひとこと」には、alertの日だけ自動で1行入る（`visuals.talk_lines`、記録ファイルの値）。
+- 注意：実際の保有者データではない・人数ではなく株数ベース・持ち合い／配当／信用取引は織り込めていない。ページにもこの注意が出る。
+

@@ -355,7 +355,8 @@ SITE_PUBLIC_URL = "https://nazenazo-souba.com"  # SITE_ROOTと連結してcanoni
 
 def _extra_css() -> str:
     import calendar_view  # 循環importを避けるため呼び出し時に読む
-    return visuals.CSS + calendar_view.CSS
+    import underwater_view
+    return visuals.CSS + calendar_view.CSS + underwater_view.CSS
 
 
 def page_shell(title: str, body: str, description: str = "", standalone: bool = False,
@@ -444,7 +445,7 @@ def site_links() -> str:
     """全ページの一番下に出す共通リンク（サイトについて・お問い合わせ・プライバシーポリシーなど）。"""
     links = [("サイトについて", f"{SITE_ROOT}/about.html"), ("お問い合わせ", f"{SITE_ROOT}/contact.html"),
              ("プライバシーポリシー・免責事項", privacy_url()), ("過去の記事一覧", archive_url()),
-             ("経済カレンダー", f"{SITE_ROOT}/calendar.html"),
+             ("経済カレンダー", f"{SITE_ROOT}/calendar.html"), ("含み損メーター", f"{SITE_ROOT}/underwater.html"),
              ("金融用語辞典", glossary_url())]
     html = " ／ ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in links)
     if YOUTUBE_URL:
@@ -462,6 +463,8 @@ def masthead(date_label: str, archive_url: str | None = None, glossary_url: str 
         nav_links.append(f'<a href="{esc(archive_url)}">過去の記事一覧</a>')
     if glossary_url and page != "glossary":
         nav_links.append(f'<a href="{esc(glossary_url)}">金融用語辞典</a>')
+    if page != "underwater" and (Path(__file__).parent / "data" / "underwater_latest.json").exists():
+        nav_links.append(f'<a href="{esc(SITE_ROOT)}/underwater.html">含み損メーター</a>')
     if page != "calendar":
         nav_links.append(f'<a href="{esc(SITE_ROOT)}/calendar.html">経済カレンダー</a>')
     if page != "practice" and (Path(__file__).parent / "data" / "practice").exists():

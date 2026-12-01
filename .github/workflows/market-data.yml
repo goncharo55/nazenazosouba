@@ -64,6 +64,11 @@ jobs:
             python fetch_market_data.py --date "$DATE" || true
           done
 
+      # 含み損メーター（日経225の保有株のうち何割が含み損かの推定）。東証の当日分がそろっていなければ失敗して次の回に任せる
+      - name: Build underwater meter
+        continue-on-error: true
+        run: python underwater.py --date "${{ steps.fetch.outputs.date }}"
+
       # 金曜は週次データ(週刊動画用)も作る。前週金曜と今週金曜の market_*.json だけから計算する
       - name: Build weekly data (Thursdays = 週刊動画の公開日)
         run: |
@@ -74,7 +79,7 @@ jobs:
         run: |
           git config user.name "market-data-bot"
           git config user.email "market-data-bot@users.noreply.github.com"
-          git add data/market_*.json data/weekly_*.json 2>/dev/null || git add data/market_*.json
+          git add data/market_*.json data/weekly_*.json data/underwater_*.json 2>/dev/null || git add data/market_*.json data/underwater_*.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "market data ${{ steps.fetch.outputs.date }}"
           for i in 1 2 3; do

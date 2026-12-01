@@ -226,7 +226,49 @@ def verify(ed: dict, mk: dict, fix: bool = False, check_unlisted: bool = True):
             if w in s:
                 errors.append(f"[meta] {where} に裏側の話（「{w}」）が入っています。読者向けの文章から消してください: {strip_tags(s)[:60]}…")
                 break
+    errors += underwater_errors(ed)
     return errors, warns, fixed
+
+
+def underwater_errors(ed: dict) -> list[str]:
+    """記事に「含み損」の%やポイントを書いたとき、data/underwater_latest.json の値と合っているか（最新日の記事だけ検査）。"""
+    try:
+        import underwater
+        j = underwater.load_latest()
+    except Exception:  # noqa: BLE001
+        return []
+    if not j or ed.get("edition_date") != j.get("date"):
+        return []
+    vals = [v for _, v in j["series"]]
+    allowed = set()
+    for k in (0, 1, 5, 21):
+        if len(vals) > k:
+            allowed.add(round(vals[-1 - k] * 100, 1))
+            allowed.add(float(round(vals[-1 - k] * 100)))
+    for v in (max(vals), min(vals)):
+        allowed.add(round(v * 100, 1))
+        allowed.add(float(round(v * 100)))
+    for k in (1, 5, 21):
+        if len(vals) > k:
+            allowed.add(round(abs(vals[-1] - vals[-1 - k]) * 100, 1))
+            allowed.add(float(round(abs(vals[-1] - vals[-1 - k]) * 100)))
+    allowed.add(round(j["under_simple"] * 100, 1))
+    errs = []
+    for where, text in all_text_chunks(ed):
+        text = strip_tags(text)
+        for sent in re.split(r"(?<=。)", text):
+            if "含み損" not in sent or not ("推定" in sent or "メーター" in sent):
+                continue
+            for m in re.finditer(r"(\d+(?:\.\d+)?)\s*(%|ポイント|割)", sent):
+                n, unit = float(m.group(1)), m.group(2)
+                if unit == "割":
+                    ok = any(abs(a / 10 - n) <= 0.6 for a in allowed)
+                else:
+                    ok = any(abs(a - n) <= 0.15 for a in allowed)
+                if not ok:
+                    errs.append(f"[含み損メーター] {where}: 「{m.group(0)}」は data/underwater_latest.json の値"
+                                f"（きょう{vals[-1] * 100:.1f}%、前日比、1年の最高{max(vals) * 100:.1f}%・最低{min(vals) * 100:.1f}%）と合いません")
+    return errs
 
 
 META_WORDS = ("yfinance", "WebSearch", "実データ", "取得エラー", "データ取得", "自動取得", "データが取得でき", "値が取得でき",

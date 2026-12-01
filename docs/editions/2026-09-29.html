@@ -397,6 +397,54 @@
     .up-when { display:none; } .up-long { display:none; } .up-time { display:none; }
   }
 
+  /* ---- 含み損メーター ---- */
+  .uw-meter { background: var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px 24px 18px; box-shadow: var(--shadow); margin:0 0 24px; }
+  .uw-label { font-size:12.5px; color: var(--ink-faint); margin:0 0 4px; }
+  .uw-big { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
+  .uw-big .num { font-size:64px; font-weight:600; line-height:1; color: var(--down); }
+  .uw-unit { font-size:26px; color: var(--down); }
+  .uw-head { font-size:19px; font-weight:600; margin-left:12px; }
+  .uw-sub { margin:6px 0 14px; color: var(--ink-soft); }
+  .uw-gauge { position:relative; height:16px; border-radius:999px; background: var(--surface-2); border:1px solid var(--line); margin:6px 0 30px; }
+  .g-fill { height:100%; border-radius:999px; background: linear-gradient(90deg, color-mix(in srgb, var(--down) 45%, var(--surface)), var(--down)); }
+  .g-mark { position:absolute; top:-5px; width:4px; height:24px; background: var(--ink); border-radius:2px; transform:translateX(-2px); }
+  .uw-gauge span { position:absolute; top:20px; font-size:11px; color: var(--ink-faint); }
+  .g-0 { left:0; } .g-50 { left:50%; transform:translateX(-50%); } .g-100 { right:0; }
+  .uw-cmps { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
+  .uw-cmp { background: var(--surface-2); border-radius:10px; padding:8px 14px; display:flex; gap:10px; align-items:baseline; font-size:13px; }
+  .uw-cmp b { font-family:'IBM Plex Mono',monospace; font-size:15px; } .uw-cmp em { font-style:normal; font-family:'IBM Plex Mono',monospace; font-size:12.5px; }
+  .uw-cmp em.up { color: var(--up); } .uw-cmp em.down { color: var(--down); }
+  .uw-pos { font-size:13px; color: var(--ink-soft); margin:6px 0 0; }
+  .uw-section { margin: 36px 0; } .uw-section h2 { font-family:'Newsreader','Yu Mincho','Hiragino Mincho ProN',serif; font-size:23px; margin:0 0 12px; }
+  .uw-sub3 { font-size:15px; margin:26px 0 8px; }
+  .uw-chart { width:100%; height:auto; background: var(--surface); border:1px solid var(--line); border-radius:12px; }
+  .ch-grid { stroke: var(--line); stroke-width:1; } .ch-ylab, .ch-xlab { font-size:11px; fill: var(--ink-faint); font-family:'IBM Plex Mono',monospace; }
+  .ch-line { stroke: var(--down); stroke-width:2; stroke-linejoin:round; } .ch-area { fill: var(--down); opacity:.10; }
+  .ch-now { fill: var(--down); stroke: var(--surface); stroke-width:2; } .ch-alert { fill:#E0A12B; stroke: var(--surface); stroke-width:1; }
+  .ch-ann { font-size:11px; fill: var(--ink-soft); font-family:'IBM Plex Mono',monospace; }
+  .uw-cap { font-size:12.5px; color: var(--ink-faint); margin:8px 0 0; }
+  .rk-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap:18px; }
+  .rk { background: var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px 8px; }
+  .rk h3 { font-size:15px; margin:0 0 2px; } .rk-note { font-size:12.5px; color: var(--ink-faint); margin:0 0 8px; }
+  .rk ol { list-style:none; margin:0; padding:0; } .rk li { display:grid; grid-template-columns: minmax(0,1fr) 90px 40px; gap:10px; align-items:center; padding:6px 0; border-top:1px solid var(--line); font-size:14px; }
+  .rk-name small, .t-name small { display:block; font-size:11px; color: var(--ink-faint); font-family:'IBM Plex Mono',monospace; }
+  .rk-pct { text-align:right; font-family:'IBM Plex Mono',monospace; font-size:13px; }
+  .bar { display:block; height:7px; border-radius:4px; background: var(--surface-2); overflow:hidden; } .bar i { display:block; height:100%; background: var(--down); }
+  .big-list { margin:0; padding-left:1.2em; font-size:14.5px; } .big-list li { margin-bottom:4px; }
+  .uw-tools { margin:8px 0 10px; } #uwSearch { width:100%; max-width:420px; padding:10px 14px; border:1px solid var(--line); border-radius:999px; background: var(--surface); color: var(--ink); font:inherit; font-size:14px; }
+  .uw-tablewrap { max-height:560px; overflow:auto; border:1px solid var(--line); border-radius:12px; background: var(--surface); }
+  .uw-table { border-collapse:collapse; width:100%; font-size:14px; }
+  .uw-table th { position:sticky; top:0; background: var(--surface-2); text-align:left; font-size:12.5px; font-weight:600; padding:9px 12px; cursor:pointer; white-space:nowrap; border-bottom:1px solid var(--line); }
+  .uw-table td { padding:8px 12px; border-top:1px solid var(--line); vertical-align:middle; }
+  .t-under { min-width:150px; } .t-under .bar { display:inline-block; width:90px; margin-right:8px; vertical-align:middle; } .t-under span { font-family:'IBM Plex Mono',monospace; font-size:13px; }
+  .t-cost, .t-px, .t-pl { font-family:'IBM Plex Mono',monospace; text-align:right; } .t-pl.up { color: var(--up); } .t-pl.down { color: var(--down); }
+  @media (max-width: 600px) {
+    .uw-cmps { display:grid; grid-template-columns: repeat(3, 1fr); gap:8px; } .uw-cmp { flex-direction:column; gap:2px; padding:8px 10px; align-items:flex-start; }
+    .uw-big .num { font-size:52px; } .uw-head { margin-left:0; font-size:17px; } .uw-meter { padding:18px 16px 14px; }
+    .uw-table .t-cost, .uw-table th.t-cost { display:none; } .t-under .bar { width:60px; }
+    .rk li { grid-template-columns: minmax(0,1fr) 60px 36px; }
+  }
+
   </style>
 </head>
 <body>
@@ -411,7 +459,7 @@
       </div>
       <div class="masthead-meta">
         2026年9月29日号
-        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/practice/">今週の実践</a></div>
+        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/practice/">今週の実践</a></div>
       </div>
     </div>
   </header>
@@ -725,7 +773,7 @@
       ／ <a href="/privacy.html">プライバシーポリシー</a></p>
   </footer>
 
-<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
+<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
 </div>
 </body>
 </html>

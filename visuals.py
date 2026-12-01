@@ -314,6 +314,24 @@ def talk_lines(ed: dict) -> list[tuple[str, str, str]]:
             txt += _esc(_tone(sent, "metan"))
         lines.append(("metan", "think", txt))
 
+    # ずんだもん：含み損メーターが大きく動いた日だけ（data/underwater_alerts.json に記録された日）
+    try:
+        import underwater
+        al = underwater.load_alerts().get(seed)
+    except Exception:  # noqa: BLE001
+        al = None
+    if al:
+        parts = []
+        d = al["delta_pt"]
+        if any(k.startswith("jump") for k in al["kinds"]):
+            parts.append(f'前の日より<span class="num">{abs(d):.1f}ポイント</span>{"増えた" if d > 0 else "減った"}')
+        if "year_high" in al["kinds"]:
+            parts.append("過去1年でいちばん高い水準")
+        if "year_low" in al["kinds"]:
+            parts.append("過去1年でいちばん低い水準")
+        lines.append(("zunda", "surprise", f'<a href="/underwater.html">含み損メーター</a>が大きく動いたのだ。日経225の保有株の'
+                      f'<span class="num">{al["under"] * 100:.1f}%</span>が含み損（推定）で、{"、".join(parts)}なのだ！'))
+
     # ずんだもん：クイズへの誘い
     if ed.get("quiz"):
         lines.append(("zunda", "happy", _pick(seed, "z3", [
@@ -332,8 +350,7 @@ def _avatar(who: str, expr: str) -> str:
 _H = {"zunda": 125, "metan": 115}  # 300px幅の書き出し画像(300x250 / 300x229)の縦横比から、width=150 のときの高さ
 
 
-def talk_html(ed: dict) -> str:
-    lines = talk_lines(ed)
+def render_lines(lines: list, label: str = "きょうのひとこと") -> str:
     if not lines:
         return ""
     rows = []
@@ -341,9 +358,13 @@ def talk_html(ed: dict) -> str:
         name = "ずんだもん" if who == "zunda" else "めたん"
         rows.append(f'<div class="talk-row talk-{who}">{_avatar(who, expr)}'
                     f'<div class="bubble"><span class="who">{name}</span><p>{text}</p></div></div>')
-    return (f'<section class="talk" aria-label="きょうのひとこと"><p class="talk-label">きょうのひとこと</p>'
+    return (f'<section class="talk" aria-label="{label}"><p class="talk-label">{label}</p>'
             f'{"".join(rows)}'
             f'<p class="talk-credit">キャラクター：VOICEVOX:ずんだもん／VOICEVOX:四国めたん（立ち絵：坂本アヒル様）</p></section>')
+
+
+def talk_html(ed: dict) -> str:
+    return render_lines(talk_lines(ed))
 
 
 def video_cta_html(youtube_url: str) -> str:

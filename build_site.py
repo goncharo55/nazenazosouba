@@ -111,6 +111,13 @@ def main():
     print("wrote", DOCS / "calendar.html", "and calendar.ics")
     info_urls = list(info_urls) + [render.SITE_PUBLIC_URL + "/calendar.html"]
 
+    # 含み損メーター（データは underwater.py が毎日作る。無ければ作らない）
+    import underwater_view
+    if underwater_view.available():
+        (DOCS / "underwater.html").write_text(underwater_view.page_html(), encoding="utf-8")
+        info_urls.append(render.SITE_PUBLIC_URL + "/underwater.html")
+        print("wrote", DOCS / "underwater.html")
+
     thin = {t["term"] for t in terms if render.is_thin_term(t, render.find_related_editions(t["term"], all_editions))}
     build_sitemap(editions_meta, latest_date, [t for t in terms if t["term"] not in thin], practice_urls, info_urls)
     build_robots()
