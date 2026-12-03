@@ -357,12 +357,13 @@ def _extra_css() -> str:
     import calendar_view  # 循環importを避けるため呼び出し時に読む
     import underwater_view
     import glossary_extra
-    return visuals.CSS + calendar_view.CSS + underwater_view.CSS + glossary_extra.CSS
+    import related
+    return visuals.CSS + calendar_view.CSS + underwater_view.CSS + glossary_extra.CSS + related.CSS
 
 
 def page_shell(title: str, body: str, description: str = "", standalone: bool = False,
                 canonical_path: str | None = None, page_type: str = "website",
-                published_date: str | None = None, extra_head: str = "") -> str:
+                published_date: str | None = None, extra_head: str = "", og_image: str | None = None) -> str:
     """standalone=True で完全なHTMLドキュメント(<!doctype html>から)を出力する。
     GitHub Pagesなど、Artifactラッパーを経由しない配信先ではこちらを使う。
     canonical_path はSITE_ROOTからの絶対パス(例: "/", "/archive.html", "/editions/2026-08-19.html")。
@@ -388,12 +389,13 @@ def page_shell(title: str, body: str, description: str = "", standalone: bool = 
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{esc(canonical_url)}">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:image" content="{esc(SITE_PUBLIC_URL)}/og.png">
+  <meta property="og:image" content="{esc(SITE_PUBLIC_URL + (og_image or "/og.png"))}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(title)}">
   <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{esc(SITE_PUBLIC_URL + (og_image or "/og.png"))}">
 """
         if page_type == "article" and published_date:
             json_ld = (
@@ -402,6 +404,7 @@ def page_shell(title: str, body: str, description: str = "", standalone: bool = 
                 f'"description":{json.dumps(description, ensure_ascii=False)},'
                 f'"datePublished":{json.dumps(published_date, ensure_ascii=False)},'
                 f'"url":{json.dumps(canonical_url, ensure_ascii=False)},'
+                + (f'"image":[{json.dumps(SITE_PUBLIC_URL + og_image, ensure_ascii=False)}],' if og_image else '') +
                 '"author":{"@type":"Organization","name":' + json.dumps(SITE_NAME_A + SITE_NAME_B, ensure_ascii=False) + '},'
                 '"publisher":{"@type":"Organization","name":' + json.dumps(SITE_NAME_A + SITE_NAME_B, ensure_ascii=False) + '}}'
             )
@@ -697,6 +700,17 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
     movers_html = "\n      ".join(render_movers_panel(p) for p in movers_panels.values())
     quiz_html = render_quiz(edition.get("quiz"), shuffle_seed=edition["edition_date"])
 
+    import related
+    rel_eds = related.related_editions(edition, 5)
+    rel_terms = related.terms_in(edition, 8)
+    related_html = ""
+    if rel_eds:
+        related_html += ('<section class="related"><h2>あわせて読みたい記事</h2><ul class="rel-list">' + "".join(
+            f'<li><span class="rel-date">{esc(o["edition_date"])}</span><a href="{esc(edition_url(o["edition_date"]))}">{esc(related.short_headline(o))}</a>'
+            + (f'<span class="rel-why">{esc(why)}</span>' if why else "") + '</li>' for o, why in rel_eds) + '</ul></section>')
+    if rel_terms:
+        related_html += ('<section class="related"><h2>この記事に出てきた用語</h2><ul class="rel-terms">' + "".join(
+            f'<li><a href="{esc(term_url(t["term"]))}">{esc(t["term"])}</a></li>' for t in rel_terms) + '</ul></section>')
     upcoming_widget = ""
     if as_index:
         import calendar_view
@@ -749,6 +763,7 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
   {quiz_html}
   {visuals.video_cta_html(YOUTUBE_URL)}
   {affiliate.ad_html(edition)}
+  {related_html}
   {recent_html}
   <footer class="footer">
     <p class="sources">{edition.get('sources_note','')}</p>
@@ -779,6 +794,7 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
     return page_shell(seo_title(edition), body,
                        description=description if len(description) <= 150 else description[:148] + "…", standalone=standalone,
                        canonical_path=edition_url(edition["edition_date"]), page_type="article",
+                       og_image=f"/og/{edition['edition_date']}.jpg",
                        published_date=edition.get("generated_at", edition["edition_date"]),
                        extra_head=f'  <script type="application/ld+json">{crumbs}</script>\n')
 

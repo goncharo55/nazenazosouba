@@ -410,14 +410,21 @@ def pick_theme(ed: dict) -> str:
     return best
 
 
-def banner_html(ed: dict) -> str:
-    """テーマのバナーを1枚。テーマごとに複数ある場合は、日付で決定的に選ぶ(同じ日は常に同じ絵)。"""
+def banner_file(ed: dict):
+    """その記事のバナー画像ファイル(Path)。無ければ None。同じ日付なら常に同じ絵。"""
     theme = pick_theme(ed)
     files = sorted(BANNER_DIR.glob(f"{theme}_*.webp")) or sorted(BANNER_DIR.glob("market_*.webp"))
     if not files:
+        return None
+    return files[int(hashlib.sha1(ed.get("edition_date", "").encode()).hexdigest(), 16) % len(files)]
+
+
+def banner_html(ed: dict) -> str:
+    """テーマのバナーを1枚。テーマごとに複数ある場合は、日付で決定的に選ぶ(同じ日は常に同じ絵)。"""
+    f = banner_file(ed)
+    if not f:
         return ""
-    f = files[int(hashlib.sha1(ed.get("edition_date", "").encode()).hexdigest(), 16) % len(files)]
-    label = THEME_LABEL.get(theme, "株式市場")
+    label = THEME_LABEL.get(pick_theme(ed), "株式市場")
     return (f'<div class="banner"><img src="/img/banners/{f.name}" width="1000" height="430" '
             f'alt="{label}のイラスト" decoding="async" fetchpriority="high"></div>')
 

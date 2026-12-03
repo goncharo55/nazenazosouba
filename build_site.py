@@ -39,11 +39,11 @@ def main():
 
     latest_date = editions_meta[0]["edition_date"]  # list_editions は新しい順
 
-    all_editions = []
-    for meta in editions_meta:
-        d = meta["edition_date"]
-        edition = db.get_edition(d)
-        all_editions.append(edition)
+    all_editions = [db.get_edition(meta["edition_date"]) for meta in editions_meta]
+    import related
+    related.init(all_editions, db.list_glossary())  # 記事どうしの関連づけ・記事に出てくる用語
+    for edition in all_editions:
+        d = edition["edition_date"]
         html = render.build_edition_html(edition)
         out = DOCS / "editions" / f"{d}.html"
         out.write_text(html, encoding="utf-8")

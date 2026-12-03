@@ -1,0 +1,51 @@
+# 記事ごとのシェア画像（docs/og/<日付>.jpg）を、足りない分だけ作ってコミットする。
+# 毎日の記事ルーティンが記事を push すると動く（Actionsのbotのpushでは、この処理は再度動かない）。
+# 画像は記事の公開より少し遅れて出る。
+name: og-images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/edition_*.json"
+      - "data/archive.db"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: og-images
+  cancel-in-progress: false
+
+jobs:
+  og:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fonts and Pillow
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y fonts-noto-cjk
+          pip install pillow
+
+      - name: Build missing share images
+        run: python make_og_images.py
+
+      - name: Commit images
+        run: |
+          git config user.name "og-images-bot"
+          git config user.email "og-images-bot@users.noreply.github.com"
+          git add docs/og
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "og images"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
