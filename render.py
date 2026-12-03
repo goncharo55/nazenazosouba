@@ -356,7 +356,8 @@ SITE_PUBLIC_URL = "https://nazenazo-souba.com"  # SITE_ROOTと連結してcanoni
 def _extra_css() -> str:
     import calendar_view  # 循環importを避けるため呼び出し時に読む
     import underwater_view
-    return visuals.CSS + calendar_view.CSS + underwater_view.CSS
+    import glossary_extra
+    return visuals.CSS + calendar_view.CSS + underwater_view.CSS + glossary_extra.CSS
 
 
 def page_shell(title: str, body: str, description: str = "", standalone: bool = False,
@@ -649,6 +650,20 @@ def render_quiz(quiz: dict | None, shuffle_seed: str | None = None) -> str:
 """
 
 
+def seo_title(edition: dict) -> str:
+    """検索結果に出るタイトル。日付（「12月2日」）を頭に置き、長い見出しは「―」の前までにして、全体を60字前後に収める。"""
+    from datetime import date as _d
+    d = _d.fromisoformat(edition["edition_date"])
+    base = (edition.get("headline") or "").strip()
+    if len(base) > 40:
+        first = re.split(r"\s*[―—]+\s*", base)[0].strip()
+        if len(first) >= 16:
+            base = first
+    if len(base) > 44:
+        base = base[:43] + "…"
+    return f"【{d.month}月{d.day}日】{base} — {SITE_NAME_A}{SITE_NAME_B}"
+
+
 def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = False,
                        recent: list[dict] | None = None) -> str:
     """as_index=True でトップページ用（サイト自身のタイトル・説明・canonical "/"、最近の記事の一覧つき）。"""
@@ -761,8 +776,8 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
         {"@type": "ListItem", "position": 2, "name": "過去の記事一覧", "item": SITE_PUBLIC_URL + a_url},
         {"@type": "ListItem", "position": 3, "name": date_label,
          "item": SITE_PUBLIC_URL + edition_url(edition["edition_date"])}]}, ensure_ascii=False)
-    return page_shell(f"{edition['headline']} — {SITE_NAME_A}{SITE_NAME_B}", body,
-                       description=description, standalone=standalone,
+    return page_shell(seo_title(edition), body,
+                       description=description if len(description) <= 150 else description[:148] + "…", standalone=standalone,
                        canonical_path=edition_url(edition["edition_date"]), page_type="article",
                        published_date=edition.get("generated_at", edition["edition_date"]),
                        extra_head=f'  <script type="application/ld+json">{crumbs}</script>\n')
@@ -932,11 +947,15 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
     definition = term_row["definition"]
     a_url, g_url = archive_url(), glossary_url()
 
+    import glossary_extra
     related_eds = find_related_editions(term, editions)
     if related_eds:
+        base = _term_base(term)
         li = "\n      ".join(
             f'<li><span class="term-date">{esc(e["edition_date"])}</span>'
-            f'<a href="{esc(edition_url(e["edition_date"]))}">{esc(e["headline"])}</a></li>'
+            f'<a href="{esc(edition_url(e["edition_date"]))}">{esc(e["headline"])}</a>'
+            + (f'<span class="term-ex">「{esc(glossary_extra.excerpt(base, e))}」</span>' if glossary_extra.excerpt(base, e) else "")
+            + '</li>'
             for e in related_eds
         )
         related_ed_html = f"""<section class="term-section">
@@ -948,17 +967,30 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
     else:
         related_ed_html = ""
 
-    same_cat = [t for t in all_terms if t["term"] != term and category and t.get("category") == category][:8]
+    same_cat = glossary_extra.related_terms(term, _term_base, all_terms, 6)
     if same_cat:
         li = "\n      ".join(f'<li><a href="{esc(term_url(t["term"]))}">{esc(t["term"])}</a></li>' for t in same_cat)
         related_term_html = f"""<section class="term-section">
-    <h2>あわせて読みたい用語（{esc(category)}）</h2>
+    <h2>あわせて読みたい用語</h2>
     <ul>
       {li}
     </ul>
   </section>"""
     else:
         related_term_html = ""
+
+    ex = glossary_extra.get(term)
+    extra_html = ""
+    if ex:
+        cards = [f'<section class="term-card"><h2>かんたんに言うと</h2><p>{esc(ex["p"])}</p></section>']
+        if ex.get("f"):
+            cards.append('<section class="term-card formula"><h2>計算のしかた</h2>'
+                         f'<p class="fm">{esc(ex["f"])}</p>' + (f'<p>{esc(ex["e"])}</p>' if ex.get("e") else "") + '</section>')
+        cards.append(f'<section class="term-card"><h2>相場での見方</h2><p>{esc(ex["w"])}</p></section>')
+        cards.append(f'<section class="term-card"><h2>よくある勘違い・注意</h2><p>{esc(ex["n"])}</p></section>')
+        if ex.get("cta") in glossary_extra.CTA:
+            cards.append(f'<section class="term-card cta"><p>{glossary_extra.CTA[ex["cta"]][0]}</p></section>')
+        extra_html = '<div class="term-extra">' + "".join(cards) + '</div>'
 
     body = f"""
   {masthead("金融用語辞典", a_url, g_url, page="term")}
@@ -975,6 +1007,8 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
     <p class="term-def">{esc(definition)}</p>
   </section>
 
+  {extra_html}
+
   {related_ed_html}
   {related_term_html}
 
@@ -984,7 +1018,8 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
       ／ <a href="{esc(privacy_url())}">プライバシーポリシー</a></p>
   </footer>
 """
-    desc = definition if len(definition) <= 110 else definition[:108] + "…"
+    desc = ((ex["p"] + " ") if ex else "") + definition
+    desc = desc if len(desc) <= 120 else desc[:118] + "…"
     crumbs = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "金融用語辞典", "item": SITE_PUBLIC_URL + g_url},
         {"@type": "ListItem", "position": 2, "name": term, "item": SITE_PUBLIC_URL + term_url(term)}]},
@@ -999,7 +1034,7 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
                               "name": f"{SITE_NAME_A}{SITE_NAME_B} 金融用語辞典",
                               "url": SITE_PUBLIC_URL + g_url},
     }, ensure_ascii=False)
-    return page_shell(f"{term}とは？意味をやさしく解説 — {SITE_NAME_A}{SITE_NAME_B}", body,
+    return page_shell(f"{term}とは？意味・見方・よくある勘違い — {SITE_NAME_A}{SITE_NAME_B}", body,
                        description=desc, standalone=standalone, canonical_path=term_url(term),
                        extra_head=robots + f'  <script type="application/ld+json">{json_ld}</script>\n'
                                   + f'  <script type="application/ld+json">{crumbs}</script>\n')
@@ -1007,7 +1042,8 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
 
 def is_thin_term(term_row: dict, related_eds: list) -> bool:
     """説明が短く（120字未満）、どの記事にも出てこない用語ページ。noindex にしてサイトマップからも外す。"""
-    return not related_eds and len(term_row.get("definition") or "") < 120
+    import glossary_extra
+    return not related_eds and len(term_row.get("definition") or "") + glossary_extra.extra_len(term_row["term"]) < 200
 
 
 # お問い合わせ用アドレス（2026-11-20 ユーザーの指定で、期間限定メニューのサイトと同じGmailを使う）

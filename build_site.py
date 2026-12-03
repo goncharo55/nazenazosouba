@@ -64,6 +64,10 @@ def main():
     print("wrote", DOCS / "glossary.html")
 
     build_term_pages(terms, all_editions)
+    import glossary_extra
+    miss, _stray = glossary_extra.coverage(terms)
+    if miss:
+        print("WARNING: 用語ページの追加説明(glossary_extra/part_auto.json)が無い用語:", "、".join(miss))
 
     privacy_html = render.build_privacy_html()
     (DOCS / "privacy.html").write_text(privacy_html, encoding="utf-8")
