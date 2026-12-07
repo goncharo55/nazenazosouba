@@ -1,0 +1,42 @@
+# ネタ帳（neta.py）：みんなが注目しているお金・経済の言葉を毎日1枚にまとめて data/neta/ にコミットする。
+# Googleトレンドの急上昇ワードは「その時点の上位10件」しか取れないので、3時間ごとに取ってためる。
+# 毎回 data/neta/<日付>.md と latest.md を作り直す（PosTopic の /neta/money.json と、マスタの大きく動いたものも入れる）。
+# 日次記事ルーティン（クラウド）は外部に直接つなげないので、このファイルを git pull で読む。
+name: neta
+
+on:
+  schedule:
+    - cron: "7 */3 * * *"   # 3時間ごと（JSTで 9:07, 12:07, 15:07, 18:07, 21:07, 0:07, 3:07, 6:07 ごろ）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neta
+  cancel-in-progress: false
+
+jobs:
+  neta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Googleトレンドを取ってためる
+        run: python neta.py trends || echo "trends の取得に失敗（次の回でまた取る）"
+      - name: ネタ帳を作る
+        run: python neta.py build
+      - name: Commit
+        run: |
+          git config user.name "market-data-bot"
+          git config user.email "market-data-bot@users.noreply.github.com"
+          git add data/neta/
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "neta $(TZ=Asia/Tokyo date +%F' '%H:%M)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

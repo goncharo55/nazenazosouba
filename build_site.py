@@ -84,6 +84,9 @@ def main():
     import site_pages
     info_urls = site_pages.build_all(DOCS)
 
+    import guides  # 「どこで買える？」の案内ページ
+    info_urls = list(info_urls) + guides.build_all(DOCS)
+
     # フォントは別ファイルで配る（全ページで共有してキャッシュさせる）
     import shutil
     (DOCS / "fonts").mkdir(exist_ok=True)
