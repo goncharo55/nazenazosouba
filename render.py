@@ -1050,10 +1050,19 @@ def build_term_html(term_row: dict, all_terms: list[dict], editions: list[dict],
                               "name": f"{SITE_NAME_A}{SITE_NAME_B} 金融用語辞典",
                               "url": SITE_PUBLIC_URL + g_url},
     }, ensure_ascii=False)
+    # 同じ意味の用語が別名で2ページある場合は、先にできた方を正規のページにする（重複で「インデックス未登録」にならないように）
+    canon = term_url(DUPLICATE_TERMS.get(term, term))
     return page_shell(f"{term}とは？意味・見方・よくある勘違い — {SITE_NAME_A}{SITE_NAME_B}", body,
-                       description=desc, standalone=standalone, canonical_path=term_url(term),
+                       description=desc, standalone=standalone, canonical_path=canon,
                        extra_head=robots + f'  <script type="application/ld+json">{json_ld}</script>\n'
                                   + f'  <script type="application/ld+json">{crumbs}</script>\n')
+
+
+# 別名の用語 → 正規の用語（先にできた方）。別名のページは canonical を正規のページに向け、サイトマップから外す
+DUPLICATE_TERMS = {
+    "資本的支出（CAPEX）": "資本支出(CapEx)",        # 12/3 追加 ／ 正規は 10/30 追加
+    "織り込み済み": "織り込み（プライシングイン）",  # 11/1 追加 ／ 正規は 9/13 追加
+}
 
 
 def is_thin_term(term_row: dict, related_eds: list) -> bool:

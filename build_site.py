@@ -123,6 +123,7 @@ def main():
         print("wrote", DOCS / "underwater.html")
 
     thin = {t["term"] for t in terms if render.is_thin_term(t, render.find_related_editions(t["term"], all_editions))}
+    thin |= set(render.DUPLICATE_TERMS)  # 別名の用語ページもサイトマップに載せない（正規のページだけ）
     build_sitemap(editions_meta, latest_date, [t for t in terms if t["term"] not in thin], practice_urls, info_urls)
     build_robots()
 
