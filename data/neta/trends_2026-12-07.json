@@ -22,7 +22,7 @@
     }
    ],
    "first_seen": "22:00",
-   "last_seen": "22:00"
+   "last_seen": "22:17"
   },
   "浅田真央": {
    "word": "浅田真央",
@@ -45,14 +45,14 @@
     }
    ],
    "first_seen": "22:00",
-   "last_seen": "22:00"
+   "last_seen": "22:17"
   },
   "共同通信": {
    "word": "共同通信",
    "traffic": "500+",
    "news": [],
    "first_seen": "22:00",
-   "last_seen": "22:00"
+   "last_seen": "22:17"
   },
   "ジョリー": {
    "word": "ジョリー",
@@ -75,7 +75,7 @@
     }
    ],
    "first_seen": "22:00",
-   "last_seen": "22:00"
+   "last_seen": "22:17"
   },
   "石橋貴明": {
    "word": "石橋貴明",
@@ -88,7 +88,7 @@
     }
    ],
    "first_seen": "22:00",
-   "last_seen": "22:00"
+   "last_seen": "22:17"
   },
   "テスラ": {
    "word": "テスラ",
@@ -204,6 +204,121 @@
    ],
    "first_seen": "22:00",
    "last_seen": "22:00"
+  },
+  "dazn サッカー": {
+   "word": "dazn サッカー",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "セリエAで唯一無敗キープの首位ラツィオ、ガットゥーゾ監督「攻守両面でものすごい」…元ラツィオの敵将から驚きの声「私がいたら現在の結果はなかった」？ ｜ セリエA",
+     "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/2026-12-07-seriea-lazio-atalanta-gattuso-sarr/18te3diznsr6u183xm1f5z3swz",
+     "source": "DAZN"
+    },
+    {
+     "title": "ラツィオ対アタランタの『CM』採点：ザッカーニはクレスポを思わせる一撃、クルストヴィッチは止まらない",
+     "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E3%83%A9%E3%83%84%E3%82%A3%E3%82%AA%E5%AF%BE%E3%82%A2%E3%82%BF%E3%83%A9%E3%83%B3%E3%82%BF%E3%81%AE-cm-%E6%8E%A1%E7%82%B9-%E3%82%B5%E3%82%99%E3%83%83%E3%82%AB%E3%83%BC%E3%83%8B%E3%81%AF%E3%82%AF%E3%83%AC%E3%82%B9%E3%83%9B%E3%82%9A%E3%82%92%E6%80%9D%E3%82%8F%E3%81%9B%E3%82%8B%E4%B8%80%E6%92%83-%E3%82%AF%E3%83%AB%E3%82%B9%E3%83%88%E3%82%A6%E3%82%99%E3%82%A3%E3%83%83%E3%83%81%E3%81%AF%E6%AD%A2%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84/blt4fd6a2a43efd6288",
+     "source": "Goal.com"
+    },
+    {
+     "title": "首位ラツィオ、2点差追いつき開幕14戦無敗のクラブ記録更新…次節はローマとの首位決戦（サッカーキング）",
+     "url": "https://news.yahoo.co.jp/articles/2893bed57c69201056f6ddf66504f8004d04ba79",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "22:17",
+   "last_seen": "22:17"
+  },
+  "溝口修平": {
+   "word": "溝口修平",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "期限付き移籍の22歳逸材が「良すぎる」 J1で株急上昇…ブレークの証“32” サポ絶賛「絶対返却しません」（THE ANSWER）",
+     "url": "https://news.yahoo.co.jp/articles/b50e4e28a92482bb79ac49ffe46db9de53e7b3f5",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "自らの手で掴み取った今季初先発。ヴェルディ白井亮丞が語った京都戦への強い覚悟「なかなかうまくいっていなくて…」",
+     "url": "https://news.yahoo.co.jp/articles/d1a1ac34e44b09b6349df57c5f4b8fe8d1563d9b",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【マッチレポート】J1-18[H] 京都サンガF.C.戦『石にかじりついても』（26.12.6） : 「スタンド・バイ・グリーン」海江田哲朗",
+     "url": "https://www2.targma.jp/standbygreen/2026/12/07/post94104/",
+     "source": "タグマ！"
+    }
+   ],
+   "first_seen": "22:17",
+   "last_seen": "22:17"
+  },
+  "今日好き マニラ編": {
+   "word": "今日好き マニラ編",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "「今日好き」第4弾ブロマイドがファミマに登場 マニラ編参加メンバー全10人が集結",
+     "url": "https://article.auone.jp/d6faa7b0-2b6a-489c-af3d-4468577f3046",
+     "source": "au Webポータル"
+    },
+    {
+     "title": "＜今日、好きになりました。マニラ編＞井上裕介らも「もうカップルじゃん」ナイトプールで急接近「久しぶりだ、キュンキュンするの」",
+     "url": "https://news.yahoo.co.jp/articles/0cdd9d525dff1623654865920d7385e44786f228",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "ファミマプリントで今日好きマニラ編メンバーのブロマイド販売開始",
+     "url": "https://portal.uqmobile.jp/detail/1/5/9/10465_9_r_20261207_1796614126547144",
+     "source": "UQライフ"
+    }
+   ],
+   "first_seen": "22:17",
+   "last_seen": "22:17"
+  },
+  "ゼンデイヤ": {
+   "word": "ゼンデイヤ",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "ゼンデイヤ、セクシーなレザーのボディスーツとニーハイブーツで見せた「絶対領域」に注目！（フィガロジャポン）",
+     "url": "https://news.yahoo.co.jp/articles/07fc1ae1416fad1995e694aca2dc1150e6628808",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "「善人なのか悪人なのかわからない」いま最も波に乗るロバート・パティンソン『デューン 砂の惑星PART3』起用の理由とは？",
+     "url": "https://www.asahi.com/and/entertainment/17109907",
+     "source": "朝日新聞"
+    },
+    {
+     "title": "【TIFFANY & CO.】アニャ・テイラー＝ジョイがベルリンで開催された映画『デューン 砂の惑星 PART3』プレミアに、ティファニーのジュエリーを纏い登場 | ティファニー・アンド・カンパニー・ジャパン・インクのプレスリリース",
+     "url": "https://prtimes.jp/main/html/rd/p/000000735.000010426.html",
+     "source": "PR TIMES"
+    }
+   ],
+   "first_seen": "22:17",
+   "last_seen": "22:17"
+  },
+  "宝くじ 当選番号": {
+   "word": "宝くじ 当選番号",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "第2161回ロト6の当選番号速報 12月7日の抽選結果、キャリーオーバー額",
+     "url": "https://www.fukuishimbun.co.jp/articles/-/2765915",
+     "source": "福井新聞社"
+    },
+    {
+     "title": "数字選択式宝くじ「ロト6」で1等4億円が発生【売場詳細あり】 | ORICON NEWS | 国内海外のニュース",
+     "url": "https://373news.com/news/national/oricon/detail/2497396",
+     "source": "南日本新聞"
+    },
+    {
+     "title": "第2161回ロト6の当選番号、抽選結果（2026年12月7日）",
+     "url": "https://www.niigata-nippo.co.jp/articles/-/956965",
+     "source": "新潟日報"
+    }
+   ],
+   "first_seen": "22:17",
+   "last_seen": "22:17"
   }
  }
 }
