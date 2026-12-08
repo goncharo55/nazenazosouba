@@ -28,6 +28,8 @@ JST = timezone(timedelta(hours=9))
 TRENDS_RSS = "https://trends.google.co.jp/trending/rss?geo=JP"
 POSTOPIC_JSON = "https://postopic.jp/neta/money.json"
 UA = {"User-Agent": "Mozilla/5.0 (nazenazo-souba neta)"}
+SHORT_X_LIKES = 20000   # ショート候補にするXのいいね数（12/7の「高校生の時給」は62,895いいね→1,274再生で歴代2位）
+SHORT_TRENDS = 2000     # ショート候補にするGoogleの検索数（approx_traffic）
 
 # お金・経済の話題とみなす言葉（ワード本体か、関連ニュースの見出しに出たら）
 ECON = ("株", "円安", "円高", "ドル", "為替", "金利", "日銀", "FRB", "利上げ", "利下げ", "決算", "上場", "IPO", "買収",
@@ -165,6 +167,16 @@ def cmd_build(day: str | None = None) -> Path:
     L.append("")
     L.append(f"## 大きく動いたもの（マスタ {mday}）")
     L += [f"- {s}" for s in movers] or ["- なし"]
+    L.append("")
+    # ショート候補：たくさんの人が反応しているお金の話題だけ（機械のふるい。強いかどうかの最終判断は人とAIで）
+    since = (datetime.strptime(day, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+    cand = [f"X {x['likes']:,}いいね（{x['date'][5:]}）：{x['line']}{('（話題：' + x['topic'] + '）') if x['topic'] else ''} {x['url']}"
+            for x in xs if x["likes"] >= SHORT_X_LIKES and x["date"] >= since]
+    cand += [f"Google 検索{w['traffic']}：{w['word']}（{w['news'][0]['title'] if w['news'] else ''}）"
+             for w in econ if _traffic(w["traffic"]) >= SHORT_TRENDS]
+    L.append(f"## ショート候補（Xで{SHORT_X_LIKES:,}いいね以上・Googleで検索{SHORT_TRENDS:,}以上のお金の話題：{len(cand)}件）")
+    L.append("ショートにするのは、①多くの人が自分ごとにできる ②意見が割れる・直感とずれる問いが立つ ③数字や制度で答えられる（一次情報で確かめられる）の3つがそろうものだけ。")
+    L += [f"- {c}" for c in cand] or ["- なし（今日は無理に作らない）"]
     L.append("")
     L.append("## 使い方のメモ")
     L.append("- ショート：Xで話題（共感・議論）× 数字で答えられるもの（例：給付額を今の制度と比べる、値上げを物価の推移と比べる）が作りやすい")
