@@ -109,6 +109,15 @@
    "kinds": [
     "jump_up"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "under": 0.3545,
+   "prev": 0.2988,
+   "delta_pt": 5.6,
+   "kinds": [
+    "jump_up"
+   ]
   }
  ]
 }
