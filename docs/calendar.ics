@@ -5,376 +5,376 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:なぜなぞ相場 主要イベント
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:2026-12-04-65868219@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-04-98538434@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:★★★ 米雇用統計（11月分）（日本時間22:30）
 DESCRIPTION:非農業部門の雇用者数・失業率など。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-08-43329860@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-08-6261943@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:★★ 日本のGDP 2次速報（7〜9月期）（日本時間08:50）
 DESCRIPTION:出典: 内閣府（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00100409
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-26141835@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-10-19428442@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:★★★ FOMC（米連邦公開市場委員会）の結果発表（日本時間04:00頃）
 DESCRIPTION:米国時間12/8〜9の会合。経済見通し（SEP）も公表。会見あり\n出典: FRB（米連邦準備制度理事会） https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-99570916@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-10-22841851@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:★★★ 米消費者物価指数 CPI（11月分）（日本時間22:30）
 DESCRIPTION:米国のインフレ（物価）の代表的な指標。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-97725490@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-11-65812476@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:★★★ 12月 メジャーSQ（先物・オプション）
 DESCRIPTION:日経平均先物・オプションの清算日（第2金曜日）。株価が荒れやすい日\n出典: 日本取引所グループ（大阪取引所のルール：第2金曜日） https://www.jpx.co.jp/derivatives/rules/last-trading-day/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-14-13537586@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-14-20118832@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:★★★ 日銀短観（12月調査）（日本時間08:50）
 DESCRIPTION:企業の景況感を調べる日銀の調査。大企業・製造業の業況判断DIなどが注目される。次回（3月調査）は2027/4/1\n出典: 日本銀行（統計データの公表・掲載予定） https://www.boj.or.jp/statistics/outline/index.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-65252668@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-17-11909848@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:★★ ECB（欧州中央銀行）の金融政策会合
 DESCRIPTION:12/16〜17の会合。2日目に結果と会見\n出典: ECB（欧州中央銀行） https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-243276@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-18-25632463@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:★★★ 日銀 金融政策決定会合の結果
 DESCRIPTION:12/17〜18の会合。総裁の会見あり\n出典: 日本銀行 https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-99896105@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-18-46661581@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:★★ 全国消費者物価指数 CPI（11月分）（日本時間08:30）
 DESCRIPTION:出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-48461742@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-24-91140183@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:★ 米国市場 短縮取引（13時で終了）
 DESCRIPTION:日本時間では12/25の3:00に取引終了\n出典: NYSE https://www.nyse.com/trade/hours-calendars
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-16416209@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-25-75231421@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:★ 東京都区部の消費者物価指数 CPI（12月分（中旬速報））（日本時間08:30）
 DESCRIPTION:全国CPIに先立って出る、物価の先行指標\n出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-70219660@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-25-49456888@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:★ 米国市場 休場（クリスマス）
 DESCRIPTION:出典: NYSE https://www.nyse.com/trade/hours-calendars
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-71699806@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-30-8032620@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:★ 東証 年内最終の売買日（大納会）
 DESCRIPTION:12/31から年始は休業\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-19905556@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2026-12-31-42106022@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:★ 東証 休場（年末休業）
 DESCRIPTION:株式市場は休み。年始は1/3(日)まで休業、取引再開は1/4\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-49648108@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-01-44710996@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:★ 東証 休場（元日）
 DESCRIPTION:株式市場は休み\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-5985170@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-01-53268117@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:★ 米国市場 休場（元日）
 DESCRIPTION:出典: NYSE https://www.nyse.com/trade/hours-calendars
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-04-77409486@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-04-44352607@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:★ 東証 年明け最初の売買日（大発会）
 DESCRIPTION:出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-08-69026889@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-08-56689117@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:★★★ 米雇用統計（12月分）（日本時間22:30）
 DESCRIPTION:非農業部門の雇用者数・失業率など。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-08-93699996@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-08-84458943@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:★★ 1月 ミニSQ
 DESCRIPTION:日経平均ミニ先物などの清算日（第2金曜日）\n出典: 日本取引所グループ（大阪取引所のルール：第2金曜日） https://www.jpx.co.jp/derivatives/rules/last-trading-day/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-11-46213852@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-11-19676584@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:★ 東証 休場（成人の日）
 DESCRIPTION:株式市場は休み\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-13-88001771@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-13-18764890@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:★★★ 米消費者物価指数 CPI（12月分）（日本時間22:30）
 DESCRIPTION:米国のインフレ（物価）の代表的な指標。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-18-53079456@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-18-94370933@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:★ 米国市場 休場（キング牧師記念日）
 DESCRIPTION:出典: NYSE https://www.nyse.com/trade/hours-calendars
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-22-96985414@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-22-95138371@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:★★★ 日銀 金融政策決定会合の結果＋展望レポート
 DESCRIPTION:1/21〜22の会合。経済・物価情勢の展望（展望レポート）も公表\n出典: 日本銀行 https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-22-67629464@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-22-66226587@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:★★ 全国消費者物価指数 CPI（12月分・2026年平均）（日本時間08:30）
 DESCRIPTION:出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-28-26141835@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-28-19428442@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:★★★ FOMC（米連邦公開市場委員会）の結果発表（日本時間04:00頃）
 DESCRIPTION:米国時間1/26〜27の会合\n出典: FRB（米連邦準備制度理事会） https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-29-54925851@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-01-29-6698465@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:★ 東京都区部の消費者物価指数 CPI（1月分（中旬速報））（日本時間08:30）
 DESCRIPTION:全国CPIに先立って出る、物価の先行指標\n出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-04-65252668@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-04-11909848@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:★★ ECB（欧州中央銀行）の金融政策会合
 DESCRIPTION:2/3〜4の会合。2日目に結果と会見\n出典: ECB（欧州中央銀行） https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-05-26946307@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-05-90305597@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:★★★ 米雇用統計（1月分）（日本時間22:30）
 DESCRIPTION:非農業部門の雇用者数・失業率など。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-11-7448570@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-11-52657224@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:★★★ 米消費者物価指数 CPI（1月分）（日本時間22:30）
 DESCRIPTION:米国のインフレ（物価）の代表的な指標。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-11-29987163@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-11-5236662@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:★ 東証 休場（建国記念の日）
 DESCRIPTION:株式市場は休み\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-12-12987793@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-12-15542221@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:★★ 2月 ミニSQ
 DESCRIPTION:日経平均ミニ先物などの清算日（第2金曜日）\n出典: 日本取引所グループ（大阪取引所のルール：第2金曜日） https://www.jpx.co.jp/derivatives/rules/last-trading-day/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-15-30544121@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-15-442629@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:★★ 日本のGDP 1次速報（10〜12月期）（日本時間08:50）
 DESCRIPTION:出典: 内閣府（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00100409
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-15-77523860@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-15-63180099@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:★ 米国市場 休場（大統領の日）
 DESCRIPTION:出典: NYSE https://www.nyse.com/trade/hours-calendars
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-19-68821054@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-19-79525683@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:★★ 全国消費者物価指数 CPI（1月分）（日本時間08:30）
 DESCRIPTION:出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-23-96912424@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-23-98627894@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:★ 東証 休場（天皇誕生日）
 DESCRIPTION:株式市場は休み\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-26-57613311@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-02-26-59042461@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:★ 東京都区部の消費者物価指数 CPI（2月分（中旬速報））（日本時間08:30）
 DESCRIPTION:全国CPIに先立って出る、物価の先行指標\n出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-05-41551572@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-05-1298500@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:★★★ 米雇用統計（2月分）（日本時間22:30）
 DESCRIPTION:非農業部門の雇用者数・失業率など。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-09-6634063@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-09-833618@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:★★ 日本のGDP 2次速報（10〜12月期）（日本時間08:50）
 DESCRIPTION:出典: 内閣府（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00100409
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-10-92560797@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-10-26782076@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:★★★ 米消費者物価指数 CPI（2月分）（日本時間22:30）
 DESCRIPTION:米国のインフレ（物価）の代表的な指標。米国も同じ日付\n出典: 米労働省(BLS) https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-12-17207594@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-12-40060964@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:★★★ 3月 メジャーSQ（先物・オプション）
 DESCRIPTION:日経平均先物・オプションの清算日（第2金曜日）。株価が荒れやすい日\n出典: 日本取引所グループ（大阪取引所のルール：第2金曜日） https://www.jpx.co.jp/derivatives/rules/last-trading-day/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-18-26141835@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-18-19428442@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:★★★ FOMC（米連邦公開市場委員会）の結果発表（日本時間03:00頃）
 DESCRIPTION:米国時間3/16〜17の会合。経済見通し（SEP）も公表。米国は夏時間のため日本時間の3:00\n出典: FRB（米連邦準備制度理事会） https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-18-243276@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-18-25632463@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:★★★ 日銀 金融政策決定会合の結果
 DESCRIPTION:3/17〜18の会合\n出典: 日本銀行 https://www.boj.or.jp/mopo/mpmsche_minu/index.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-18-65252668@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-18-11909848@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:★★ ECB（欧州中央銀行）の金融政策会合
 DESCRIPTION:3/17〜18の会合。2日目に結果と会見\n出典: ECB（欧州中央銀行） https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-19-6746329@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-19-14034062@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:★★ 全国消費者物価指数 CPI（2月分）（日本時間08:30）
 DESCRIPTION:出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-22-12400730@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-22-33877336@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:★ 東証 休場（振替休日（春分の日））
 DESCRIPTION:株式市場は休み\n出典: 日本取引所グループ https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-26-99907021@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-26-14544090@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:★ 東京都区部の消費者物価指数 CPI（3月分（中旬速報））（日本時間08:30）
 DESCRIPTION:全国CPIに先立って出る、物価の先行指標\n出典: 総務省統計局（e-Stat） https://www.e-stat.go.jp/release-calendar/statistics/00200573
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-26-95405229@nazenazo-souba.com
-DTSTAMP:20261211T085232Z
+UID:2027-03-26-53032507@nazenazo-souba.com
+DTSTAMP:20261212T084935Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:★ 米国市場 休場（聖金曜日）
