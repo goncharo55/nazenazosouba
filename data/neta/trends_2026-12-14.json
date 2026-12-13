@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-14",
+ "words": {
+  "日本経済新聞社": {
+   "word": "日本経済新聞社",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "米ゴールドマンの資産運用部門トップ、代替投資「日本でも成長機会」",
+     "url": "https://www.nikkei.com/article/DGXZQOUB026WC0S6A001C2000000/",
+     "source": "日本経済新聞"
+    },
+    {
+     "title": "ブラックロックＣＦＯ、プライベートクレジットの底堅さを強調",
+     "url": "https://www.reuters.com/jp/markets/bonds/O6HM4CN3MVND5GAE33R5EJRVIU-2026-12-09/",
+     "source": "Reuters"
+    },
+    {
+     "title": "ブラックロック、ゴールドマン・サックス会議で成長の多様化を強調",
+     "url": "https://jp.investing.com/news/transcripts/article-93CH-1783439",
+     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "仙台 天気": {
+   "word": "仙台 天気",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "【会津若松市】12/14 最高7℃、冷えるタイミングがありそう、朝から昼間は雨の予想【朝版】",
+     "url": "https://news.yahoo.co.jp/articles/363af5209e73aa1f20360d17ed300331f9b15508",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【仙台市青葉区】12/14 最高6℃、冷え込み、朝は雪やみぞれ、昼間も雨や雪の可能性がある予想【朝版】",
+     "url": "https://news.yahoo.co.jp/articles/46c1851f229ae5211039f0fdf2557b0bd29d2b34",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【奥州市】12/14 最高3℃、冷え込み、朝から昼間は雪の予想【朝版】",
+     "url": "https://news.yahoo.co.jp/articles/4fe1e571514ff80a6be52c7a3267d9d104431dce",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "サッカー日本女子代表": {
+   "word": "サッカー日本女子代表",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "「FIFAに感謝！」女子W杯の組み合わせに中国メディアが歓喜、自国代表は「最高の当たりくじ」も韓国は「死の組」と抽選結果を比較（フットボールチャンネル）",
+     "url": "https://news.yahoo.co.jp/articles/b58a920c82ee18eea938040bafc1953d7dbe999b",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "組み合わせおよびマッチスケジュール決定 FIFA 女子ワールドカップ ブラジル 2027",
+     "url": "https://www.jfa.jp/news/00037154/",
+     "source": "JFA"
+    },
+    {
+     "title": "【女子W杯】グループステージ組み合わせ決定 なでしこジャパンはメキシコ ・オランダ ・アルジェリアと同組「タフな相手ばかり」",
+     "url": "https://news.ntv.co.jp/category/sports/901608614baf4a2a9eb8cd918df6e74a",
+     "source": "日テレNEWS NNN"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "天気 東京": {
+   "word": "天気 東京",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "【東京都】12/14の天気予報（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.yahoo.co.jp/articles/a48c9a35aa2d76f249d83bd39d0f4631f8907691",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【12月12日 関東の天気】東京 初雪が近い！？",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3152471",
+     "source": "TBS NEWS DIG"
+    },
+    {
+     "title": "【12月12日 関東の天気】東京 初雪が近い！？｜Infoseekニュース",
+     "url": "https://news.infoseek.co.jp/article/tbs_3152471/",
+     "source": "Infoseek"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "cuaca hari ini": {
+   "word": "cuaca hari ini",
+   "traffic": "100+",
+   "news": [],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "週間天気": {
+   "word": "週間天気",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "九州南部や沖縄など 竜巻に注意",
+     "url": "https://news.yahoo.co.jp/pickup/6606071",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "明日の朝は関東で土砂降りの雨 通勤・通学は時間に余裕を持って",
+     "url": "https://weathernews.jp/news/202612/130251/",
+     "source": "ウェザーニュース"
+    },
+    {
+     "title": "14日は低気圧で荒れた天気 警報級の大雨や暴風のおそれも 東京は真冬の寒さ",
+     "url": "https://article.auone.jp/0d7e90e6-2d2a-4c29-9d97-83ad2305a759",
+     "source": "au Webポータル"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "ふたご座流星群 天気予報": {
+   "word": "ふたご座流星群 天気予報",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "ふたご座流星群 14日夜に極大",
+     "url": "https://news.yahoo.co.jp/pickup/6606083",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "三大流星群「ふたご座流星群」 明日14日(月)夜にピークを迎える",
+     "url": "https://weathernews.jp/news/202612/130061/",
+     "source": "ウェザーニュース"
+    },
+    {
+     "title": "【ライブ】ふたご座流星群2026 高感度カメラで特別ライブ配信 見頃のピーク「14日夜〜15日未明」1時間に最大60個も 月明かりの影響受けない“好条件”",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3154019",
+     "source": "TBS NEWS DIG"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "遭難": {
+   "word": "遭難",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "「仲間が滑落した」技能実習生の27歳男性と連絡とれず安否不明 SNSで呼びかけ、インドネシア国籍の39人が登山 14日早朝から警察など7人態勢で捜索へ 中央アルプス木曽駒ケ岳付近で遭難（NBS長野放送）",
+     "url": "https://news.yahoo.co.jp/articles/de48594d85f7a04e70a5c1182761ebc2efb7c0c6",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "中央アルプス木曽駒ヶ岳で技能実習生のインドネシア国籍の男性が滑落し遭難",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3154035",
+     "source": "TBS NEWS DIG"
+    },
+    {
+     "title": "中央アルプス木曽駒ヶ岳で技能実習生のインドネシア国籍の男性が滑落し遭難 | SBC NEWS | 長野のニュース | SBC信越放送",
+     "url": "https://newsdig.tbs.co.jp/articles/sbc/3154035",
+     "source": "TBS NEWS DIG"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "火災": {
+   "word": "火災",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "現在も消火活動中 アパートの1室で火災 60代男性けが 仙台（tbc東北放送）",
+     "url": "https://news.yahoo.co.jp/articles/a077a976d6ee4922ae270d94cc6c25d1a111e2de",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "速報 仙台市泉区のアパートで火事 ６０代男性がけが 消防が消火活動中",
+     "url": "https://www.fnn.jp/articles/-/1170801",
+     "source": "FNNプライムオンライン"
+    },
+    {
+     "title": "速報 仙台市泉区のアパートで火事 ６０代男性がけが 消防が消火活動中",
+     "url": "http://www.excite.co.jp/news/article/sendai_1504944785683661092/",
+     "source": "Excite エキサイト"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  },
+  "mu": {
+   "word": "mu",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "hideさん、バースデーイベント「TELL ME」など出演者で披露（サンケイスポーツ）",
+     "url": "https://news.yahoo.co.jp/articles/2ee5e1f1bdf1004c5303d6ec496f373142ccfa5d",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "defspiral（Photo by Hitomi Katada / LINKSOLU Inc.）",
+     "url": "https://natalie.mu/music/gallery/news/702646/3046210",
+     "source": "ナタリー"
+    },
+    {
+     "title": "来夢（キズ）とSORA（DEZERT）がhide with Spread Beaver「DOUBT '97（MIXED LEMONed JELLY MIX）」カバー動画を公開",
+     "url": "https://news.nicovideo.jp/watch/nw20121481?news_ref=watch_50_nw20097377",
+     "source": "ニコニコニュース"
+    }
+   ],
+   "first_seen": "06:20",
+   "last_seen": "06:20"
+  }
+ }
+}
