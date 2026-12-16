@@ -2,7 +2,7 @@
 
 みんなが注目しているお金・経済の話題。**ここの数字や話はそのまま使わない**：記事・動画にするときは、マスタ（market_*.json）や一次情報（会社・官公庁の発表、報道）で確かめてから。
 
-## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：2語）
+## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：4語）
 - **パリsg 対 マメロディ・サンダウンズ**（検索 2000+・02:01〜02:01に上位）
   - FIFAインターコンチネンタル決勝はいつ？何時キックオフ？ | DAZN News 日本（DAZN）https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/fifa-intercontinental-cup-final-when-kick-off/39zggnas7d1018yxy7y7znayp
   - ザイール＝エメリ、2度目の優勝へ「PSGの歴史に足跡を残したい」 | FIFAインターコンチネンタルカップ（DAZN News）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/bdb13e5793eac7f69ee64b9ba0c80a5aa5916994
@@ -11,7 +11,15 @@
   - 「ここまで全方位に配慮できるコメントってあるんだ」今年の漢字「嵐」への櫻井翔による”感想”にネット反響「優しさが溢れてました」（Yahoo!ニュース）https://news.yahoo.co.jp/articles/1048fb081d5f2fc7c6bcd96c2f941aa31a5c35f6
   - 【詳しく見る】2026年の“今年の漢字”は「嵐」 2位「高」3位「雨」に 20位まで紹介（テレ朝NEWS）https://news.tv-asahi.co.jp/news_society/articles/900206603.html
   - 「今年の漢字®」は「嵐」。京都・清水寺での発表を受け、全国8店舗でキャンディをライブ製造 PAPABUBBLE×漢検協会コラボレーション（PAPABUBBLE ONLINE）https://papabubble.co.jp/blogs/blog/kotoshinokanji-2
-- そのほかの急上昇（経済以外）：河合郁人、三笘薫、al-fayha vs al-nassr、psg vs mamelodi sundowns、his、白銀の城 攻略、ぽかぽか、复仇者联盟5
+- **まえだまえだ**（検索 200+・08:57〜08:57に上位）
+  - 第9話ゲストの山田真歩、円井わんからコメント到着！ | トピックス | 南田南弁護士は天才肌（www.ktv.jp）https://www.ktv.jp/minamidaminami/topics/20/
+  - ＜南田南弁護士は天才肌＞“湊人”高橋文哉と“南”芦田愛菜の恋に暗雲？ ラストの展開に視聴者から悲痛な声（ネタバレあり）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/384e7702ba8b446276c7ec13ec5519ccca56d3dd
+  - 『南田南弁護士』登場の元漫才師に反響「おっきなったよなあ」「こんな超絶イケメンに」「まえだまえだの子なんだ！」（毎日新聞）https://mainichi.jp/articles/20261216/orc/00m/200/077000c
+- **四季報**（検索 200+・08:57〜08:57に上位）
+  - キオクシア超え！今期営業利益が"大膨張する"50銘柄リスト（四季報オンライン）https://shikiho.toyokeizai.net/news/0/967128
+  - 12月16日発売！四季報最新号の【絶好調】全11社を最速公開（四季報オンライン）https://shikiho.toyokeizai.net/news/0/967706
+  - 【本日発売】減配･無配知らず！「四季報」今期配当利回りTOP50 いま株主還元に積極的な企業はここだ！（東洋経済オンライン）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/7ccc9870b8117ad7fa95ff97c40c529093d8a2d5?page=3
+- そのほかの急上昇（経済以外）：河合郁人、三笘薫、アリサ・リュウ、al-fayha vs al-nassr、psg vs mamelodi sundowns、jr 遅延、ホーネッツ 対 クリッパーズ、minimo、宇賀なつみ、his、白銀の城 攻略、ぽかぽか、复仇者联盟5、大堀彩、アンジェリーナ・ジョリー、高橋周平
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：3件）
 - 12-16 45,358いいね［経済・マネー］ローソンの無料券抽選キャンペーン（話題：無料券チャレンジ） https://x.com/i/status/2132973985357000903
