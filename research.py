@@ -36,6 +36,7 @@ RDIR = BASE / "data" / "research"
 INDEX = RDIR / "index.json"
 JST = timezone(timedelta(hours=9))
 HORIZONS = [("翌日", 1), ("1週間後", 5), ("1か月後", 21), ("3か月後", 63)]
+LONG_HORIZONS = [("6か月後", 126), ("1年後", 252)]  # --long のときだけ足す（下げたあと戻ったかを見る）
 RECENT_WEEKS = 6
 MONTHS = ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"]
 
@@ -94,6 +95,28 @@ def baseline(target: pd.Series) -> dict:
     return out
 
 
+RECOVERY_WITHIN = [("1週間以内", 5), ("1か月以内", 21), ("3か月以内", 63), ("6か月以内", 126), ("1年以内", 252)]
+
+
+def add_recovery(target: pd.Series, rows: list) -> dict:
+    """各該当日について、基準日の終値（下げる前の値段）に終値で戻るまでの営業日数。戻っていなければ None。"""
+    idx = list(target.index)
+    vals = target.values
+    for r in rows:
+        pos = idx.index(date.fromisoformat(r["base_date"]))
+        later = np.nonzero(vals[pos + 1:] >= vals[pos])[0]
+        r["recover_days"] = int(later[0] + 1) if len(later) else None
+    done = [r for r in rows if r["recover_days"] is not None or len(idx) - 1 - idx.index(date.fromisoformat(r["base_date"])) >= 252]
+    n = len(done)
+    out = {"n": n, "median_days": float(np.median([r["recover_days"] for r in done if r["recover_days"] is not None])) if n else None,
+           "within": {}}
+    for label, k in RECOVERY_WITHIN:
+        hit = sum(1 for r in done if r["recover_days"] is not None and r["recover_days"] <= k)
+        out["within"][label] = round(hit / n * 100, 1) if n else None
+    out["slowest"] = sorted(({"date": r["date"], "days": r["recover_days"]} for r in done if r["recover_days"]), key=lambda x: -x["days"])[:3]
+    return out
+
+
 def pick_dates(mask: pd.Series, gap: int) -> list:
     """条件を満たす日。同じ局面を何度も数えないよう、前の該当日から gap 営業日以内は飛ばす。"""
     out, last = [], -10**9
@@ -110,7 +133,10 @@ def run_event(a: pd.Series, b: pd.Series, threshold: float, gap: int) -> dict:
     rows, summary = forward_stats(b, dates)
     for r in rows:
         r["move"] = round(float(ret.get(date.fromisoformat(r["date"]), np.nan)), 2)
-    return {"events": rows, "summary": summary, "baseline": baseline(b)}
+    out = {"events": rows, "summary": summary, "baseline": baseline(b)}
+    if LONG_HORIZONS[0] in HORIZONS:
+        out["recovery"] = add_recovery(b, rows)
+    return out
 
 
 def run_streak(a: pd.Series, b: pd.Series, n: int, gap: int) -> dict:
@@ -190,9 +216,12 @@ def main():
     ap.add_argument("--start", default="1970-01-01")
     ap.add_argument("--gap", type=int, default=20)
     ap.add_argument("--allow-dup", action="store_true")
+    ap.add_argument("--long", action="store_true", help="6か月後・1年後も出す")
     ap.add_argument("--dry-run", action="store_true", help="結果を表示するだけで、ファイルにも記録にも残さない")
     ap.add_argument("--out", help="（確認用）結果をこのパスにだけ書き出す。data/research と記録には残さない")
     a = ap.parse_args()
+    if a.long:
+        HORIZONS.extend(LONG_HORIZONS)
 
     tickers = [a.ticker] + ([a.target] if a.target else [])
     dups = recent_dups(a.kind, tickers, a.until)
@@ -265,6 +294,10 @@ def report(res, a):
             s, bl = res["summary"].get(label), res["baseline"][label]
             if s:
                 print(f"  {label:<6} 平均{s['mean']:+6.2f}% 上がった確率{s['win_rate']:5.1f}% (n={s['n']}) | 平常時 {bl['mean']:+5.2f}% {bl['win_rate']:.1f}%")
+        if "recovery" in res:
+            rc = res["recovery"]
+            print(f"  下げる前の値段に戻った（判定できた{rc['n']}回）: 中央値{rc['median_days']}営業日 " + " ".join(f"{k}{v}%" for k, v in rc["within"].items()))
+            print(f"  遅かった例: {rc['slowest']}")
     elif a.kind == "corr":
         print(f"  いま {res['now']:+.2f}（過去の{res['percentile']:.0f}%点） 平均 {res['mean']:+.2f} 最高 {res['max']:+.2f}({res['max_date']}) 最低 {res['min']:+.2f}({res['min_date']})")
     else:
