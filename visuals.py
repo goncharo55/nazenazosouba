@@ -263,7 +263,20 @@ def talk_lines(ed: dict) -> list[tuple[str, str, str]]:
         "down": [f"きょうの日経平均は{num}、{ap}%下がったのだ…", f"日経平均は{ap}%下がって{num}なのだ…"],
         "big_down": [f"日経平均が{ap}%も下がって{num}になったのだ！びっくりなのだ！"],
     }[m]
-    lines = [("zunda", zf, _pick(seed, "z1", z1))]
+    z1_text = _pick(seed, "z1", z1)
+    anx = None
+    try:
+        import anxiety_view
+        anx = anxiety_view.anxious(ed) if anxiety_view.available() else None
+    except Exception:  # noqa: BLE001
+        anx = None
+    if anx:  # 不安になりやすい日は、気持ちから入る（データはそのあと）
+        opts = ["きょうは、ちょっと怖くなかったのだ？ ", "不安になった人もいると思うのだ。 "]
+        if m != "big_down":
+            opts.append("きょうの下げ、びっくりしたのだ… ")
+        z1_text = _pick(seed, "zf", opts) + z1_text
+        zf = "trouble" if m != "big_down" else "surprise"
+    lines = [("zunda", zf, z1_text)]
 
     # めたん：いちばん大きく動いた指標＋アメリカ株
     parts = []
@@ -284,6 +297,10 @@ def talk_lines(ed: dict) -> list[tuple[str, str, str]]:
         parts.append(f"アメリカのS&amp;P500は前の日に{mv}")
     if parts:
         lines.append(("metan", mf, " ".join(parts)))
+
+    if anx:
+        lines.append(("metan", "think", '不安なときは、<a href="/anshin.html">過去の同じくらいの下落のあと、どうなったか</a>をまとめたページも見てね。'
+                      "「必ず戻る」とは言えないけれど、良い面も気をつけたい面も、データで確かめられるわ。"))
 
     # ずんだもん：理由つきでいちばん動いた銘柄。なければキーワード
     tm = _top_mover(ed)
@@ -337,7 +354,13 @@ def talk_lines(ed: dict) -> list[tuple[str, str, str]]:
         lines.append(("zunda", "happy", _pick(seed, "z3", [
             '最後に<a href="#quiz">なぞなぞクイズ</a>があるのだ。めたんが問題を出すのだ！',
             '記事のあとの<a href="#quiz">きょうのクイズ</a>に挑戦してほしいのだ！'])))
-    return lines
+    merged: list = []
+    for who, expr, text in lines:  # 同じ話者が続くときは、1つの吹き出しにまとめる
+        if merged and merged[-1][0] == who:
+            merged[-1] = (who, merged[-1][1], merged[-1][2] + " " + text)
+        else:
+            merged.append((who, expr, text))
+    return merged
 
 
 def _avatar(who: str, expr: str) -> str:

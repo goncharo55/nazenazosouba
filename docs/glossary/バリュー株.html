@@ -477,6 +477,39 @@
   .rel-terms a:hover { border-color: var(--brand); color: var(--brand); }
   @media (max-width: 560px) { .rel-list li { grid-template-columns: 1fr; } .rel-why { grid-column:1; } }
 
+  /* ---- 不安なときに見るページ／記事のブロック ---- */
+  .now-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px,1fr)); gap:12px; }
+  .now-card { background: var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .now-name { font-size:13px; color: var(--ink-faint); margin:0 0 2px; }
+  .now-val { font-family:'IBM Plex Mono',monospace; font-size:26px; font-weight:600; margin:0; }
+  .now-pct { font-size:14px; margin-left:8px; } .now-pct.up { color: var(--up); } .now-pct.down { color: var(--down); }
+  .now-sub { font-size:13px; color: var(--ink-soft); margin:4px 0 0; line-height:1.6; } .now-date { font-size:11.5px; color: var(--ink-faint); margin:4px 0 0; }
+  .anx-read { background: var(--brand-soft); border-radius:12px; padding:16px 22px; margin:28px 0; }
+  .anx-read h2 { font-size:17px; margin:0 0 8px; } .anx-read ul { margin:0; padding-left:1.2em; } .anx-read li { margin:0 0 8px; font-size:15px; line-height:1.8; }
+  .study { background: var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 18px 10px; margin:0 0 14px; }
+  .study.hl { border-color: var(--brand); box-shadow: 0 0 0 2px color-mix(in srgb, var(--brand) 18%, transparent); }
+  .study h3 { font-size:16px; margin:0 0 8px; } .study h3 small { font-size:12px; font-weight:400; color: var(--ink-faint); margin-left:10px; }
+  .st-table { width:100%; border-collapse:collapse; font-size:14px; }
+  .st-table th, .st-table td { padding:6px 8px; border-top:1px solid var(--line); text-align:left; vertical-align:middle; }
+  .st-table thead th { font-size:12px; color: var(--ink-faint); font-weight:500; border-top:none; }
+  .st-table tbody th { font-weight:500; white-space:nowrap; width:5.5em; }
+  .st-table .num { font-family:'IBM Plex Mono',monospace; text-align:right; white-space:nowrap; } .st-table .worst { color: var(--down); }
+  .st-table thead th:nth-child(n+3) { text-align:right; }
+  .t-bar { display:flex; align-items:center; gap:10px; min-width:200px; }
+  .t-bar .bar { position:relative; flex:0 0 110px; height:8px; border-radius:4px; background: var(--surface-2); }
+  .t-bar .bar i { display:block; height:100%; border-radius:4px; background: color-mix(in srgb, var(--brand) 55%, var(--surface-2)); }
+  .t-bar .bar b { position:absolute; top:-3px; width:2px; height:14px; background: var(--ink-faint); }
+  .t-bar span.hi { color:#2F855A; font-weight:700; } .t-bar small { color: var(--ink-faint); font-size:11.5px; }
+  .st-rec { font-size:13.5px; color: var(--ink-soft); margin:8px 0 2px; }
+  .anx-block { margin:0 0 26px; background: var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px 20px 12px; }
+  .anx-title { font-weight:600; margin:0 0 4px; font-size:16px; } .anx-intro { margin:0 0 10px; font-size:14px; color: var(--ink-soft); line-height:1.7; }
+  .anx-cols { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+  .anx-col { border-radius:10px; padding:10px 14px; } .anx-col.ok { background: color-mix(in srgb, #2F855A 9%, var(--surface)); } .anx-col.ng { background: color-mix(in srgb, #D69E2E 11%, var(--surface)); }
+  .anx-col h3 { font-size:14px; margin:0 0 4px; } .anx-col ul { margin:0; padding-left:1.1em; } .anx-col li { font-size:14px; line-height:1.75; margin:0 0 6px; }
+  .anx-foot { font-size:12px; color: var(--ink-faint); margin:8px 0 2px; }
+  .anx-link { font-size:13px; margin:10px 0 0; color: var(--ink-soft); }
+  @media (max-width: 640px) { .anx-cols { grid-template-columns: 1fr; } .t-bar { min-width:0; } .t-bar .bar { flex-basis:70px; } .t-bar small { display:none; } }
+
   </style>
 </head>
 <body>
@@ -491,7 +524,7 @@
       </div>
       <div class="masthead-meta">
         金融用語辞典
-        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/practice/">今週の実践</a></div>
+        <div class="archive-link"><a href="/archive.html">過去の記事一覧</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="/anshin.html">不安なときに</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/practice/">今週の実践</a></div>
       </div>
     </div>
   </header>
@@ -536,7 +569,7 @@
       ／ <a href="/privacy.html">プライバシーポリシー</a></p>
   </footer>
 
-<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
+<nav class="site-links" aria-label="サイト案内"><a href="/about.html">サイトについて</a> ／ <a href="/contact.html">お問い合わせ</a> ／ <a href="/privacy.html">プライバシーポリシー・免責事項</a> ／ <a href="/archive.html">過去の記事一覧</a> ／ <a href="/calendar.html">経済カレンダー</a> ／ <a href="/underwater.html">含み損メーター</a> ／ <a href="/anshin.html">不安なときに見るページ</a> ／ <a href="/glossary.html">金融用語辞典</a> ／ <a href="https://www.youtube.com/@nazenazosouba" target="_blank" rel="noopener">YouTube</a><br>© なぜなぞ相場</nav>
 </div>
 </body>
 </html>

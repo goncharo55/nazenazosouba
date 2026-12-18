@@ -1,0 +1,955 @@
+{
+ "generated_at_jst": "2026-12-18 20:20 JST",
+ "data_until": "2026-12-18",
+ "note": "終値ベース。過去の結果であり将来を保証しない。売買の推奨ではない。",
+ "studies": [
+  {
+   "id": "n225_drop2",
+   "group": "drop",
+   "title": "日経平均が1日で2%以上下がった日",
+   "condition": "1日で2%以上の下落",
+   "name": "日経平均",
+   "n": 263,
+   "data_from": "1970-01-05",
+   "data_until": "2026-12-18",
+   "summary": {
+    "翌日": {
+     "n": 263,
+     "mean": 0.03,
+     "median": 0.17,
+     "win_rate": 56.7,
+     "best": 9.13,
+     "worst": -14.9
+    },
+    "1週間後": {
+     "n": 263,
+     "mean": 0.22,
+     "median": 0.23,
+     "win_rate": 52.9,
+     "best": 11.33,
+     "worst": -14.49
+    },
+    "1か月後": {
+     "n": 263,
+     "mean": 0.55,
+     "median": 0.47,
+     "win_rate": 54.8,
+     "best": 20.4,
+     "worst": -24.64
+    },
+    "3か月後": {
+     "n": 261,
+     "mean": 1.87,
+     "median": 2.42,
+     "win_rate": 57.5,
+     "best": 32.93,
+     "worst": -30.39
+    },
+    "6か月後": {
+     "n": 259,
+     "mean": 3.28,
+     "median": 3.46,
+     "win_rate": 57.1,
+     "best": 51.55,
+     "worst": -40.01
+    },
+    "1年後": {
+     "n": 256,
+     "mean": 6.66,
+     "median": 6.53,
+     "win_rate": 58.2,
+     "best": 95.8,
+     "worst": -46.06
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.2,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 54.7,
+     "median": 0.27
+    },
+    "1か月後": {
+     "win_rate": 58.1,
+     "median": 0.95
+    },
+    "3か月後": {
+     "win_rate": 60.5,
+     "median": 2.27
+    },
+    "6か月後": {
+     "win_rate": 61.4,
+     "median": 3.8
+    },
+    "1年後": {
+     "win_rate": 65.1,
+     "median": 8.73
+    }
+   },
+   "latest_event": "2026-11-16"
+  },
+  {
+   "id": "n225_drop3",
+   "group": "drop",
+   "title": "日経平均が1日で3%以上下がった日",
+   "condition": "1日で3%以上の下落",
+   "name": "日経平均",
+   "n": 124,
+   "data_from": "1970-01-05",
+   "data_until": "2026-12-18",
+   "summary": {
+    "翌日": {
+     "n": 124,
+     "mean": 0.51,
+     "median": 0.7,
+     "win_rate": 64.5,
+     "best": 9.3,
+     "worst": -10.55
+    },
+    "1週間後": {
+     "n": 124,
+     "mean": 0.95,
+     "median": 1.09,
+     "win_rate": 61.3,
+     "best": 11.33,
+     "worst": -14.49
+    },
+    "1か月後": {
+     "n": 123,
+     "mean": 0.74,
+     "median": 0.88,
+     "win_rate": 56.9,
+     "best": 17.14,
+     "worst": -25.12
+    },
+    "3か月後": {
+     "n": 122,
+     "mean": 2.54,
+     "median": 3.9,
+     "win_rate": 59.0,
+     "best": 26.26,
+     "worst": -26.93
+    },
+    "6か月後": {
+     "n": 120,
+     "mean": 3.47,
+     "median": 2.37,
+     "win_rate": 59.2,
+     "best": 51.55,
+     "worst": -34.52
+    },
+    "1年後": {
+     "n": 118,
+     "mean": 5.47,
+     "median": 2.79,
+     "win_rate": 55.1,
+     "best": 59.82,
+     "worst": -45.39
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.2,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 54.7,
+     "median": 0.27
+    },
+    "1か月後": {
+     "win_rate": 58.1,
+     "median": 0.95
+    },
+    "3か月後": {
+     "win_rate": 60.5,
+     "median": 2.27
+    },
+    "6か月後": {
+     "win_rate": 61.4,
+     "median": 3.8
+    },
+    "1年後": {
+     "win_rate": 65.1,
+     "median": 8.73
+    }
+   },
+   "latest_event": "2026-11-20"
+  },
+  {
+   "id": "n225_drop5",
+   "group": "drop",
+   "title": "日経平均が1日で5%以上下がった日",
+   "condition": "1日で5%以上の下落",
+   "name": "日経平均",
+   "n": 33,
+   "data_from": "1970-01-05",
+   "data_until": "2026-12-18",
+   "summary": {
+    "翌日": {
+     "n": 33,
+     "mean": 0.93,
+     "median": 1.55,
+     "win_rate": 69.7,
+     "best": 9.3,
+     "worst": -12.4
+    },
+    "1週間後": {
+     "n": 33,
+     "mean": 1.75,
+     "median": 3.43,
+     "win_rate": 66.7,
+     "best": 11.33,
+     "worst": -14.49
+    },
+    "1か月後": {
+     "n": 33,
+     "mean": 3.91,
+     "median": 4.77,
+     "win_rate": 69.7,
+     "best": 20.45,
+     "worst": -11.31
+    },
+    "3か月後": {
+     "n": 32,
+     "mean": 5.57,
+     "median": 5.78,
+     "win_rate": 68.8,
+     "best": 27.47,
+     "worst": -12.82
+    },
+    "6か月後": {
+     "n": 32,
+     "mean": 9.45,
+     "median": 8.81,
+     "win_rate": 68.8,
+     "best": 56.02,
+     "worst": -27.78
+    },
+    "1年後": {
+     "n": 31,
+     "mean": 13.38,
+     "median": 13.44,
+     "win_rate": 64.5,
+     "best": 87.8,
+     "worst": -36.42
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.2,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 54.7,
+     "median": 0.27
+    },
+    "1か月後": {
+     "win_rate": 58.1,
+     "median": 0.95
+    },
+    "3か月後": {
+     "win_rate": 60.5,
+     "median": 2.27
+    },
+    "6か月後": {
+     "win_rate": 61.4,
+     "median": 3.8
+    },
+    "1年後": {
+     "win_rate": 65.1,
+     "median": 8.73
+    }
+   },
+   "latest_event": "2026-11-06"
+  },
+  {
+   "id": "spx_drop2",
+   "group": "drop",
+   "title": "S&P500が1日で2%以上下がった日",
+   "condition": "1日で2%以上の下落",
+   "name": "S&P500",
+   "n": 167,
+   "data_from": "1970-01-02",
+   "data_until": "2026-12-17",
+   "summary": {
+    "翌日": {
+     "n": 167,
+     "mean": -0.14,
+     "median": -0.07,
+     "win_rate": 49.1,
+     "best": 5.12,
+     "worst": -5.74
+    },
+    "1週間後": {
+     "n": 167,
+     "mean": 0.27,
+     "median": 0.21,
+     "win_rate": 53.9,
+     "best": 7.58,
+     "worst": -10.55
+    },
+    "1か月後": {
+     "n": 166,
+     "mean": 0.71,
+     "median": 1.32,
+     "win_rate": 60.8,
+     "best": 12.67,
+     "worst": -24.13
+    },
+    "3か月後": {
+     "n": 165,
+     "mean": 2.92,
+     "median": 4.08,
+     "win_rate": 67.3,
+     "best": 22.68,
+     "worst": -29.6
+    },
+    "6か月後": {
+     "n": 165,
+     "mean": 5.27,
+     "median": 6.33,
+     "win_rate": 69.1,
+     "best": 36.38,
+     "worst": -44.75
+    },
+    "1年後": {
+     "n": 163,
+     "mean": 9.58,
+     "median": 15.14,
+     "win_rate": 69.9,
+     "best": 56.25,
+     "worst": -47.61
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.9,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 56.4,
+     "median": 0.29
+    },
+    "1か月後": {
+     "win_rate": 61.4,
+     "median": 1.11
+    },
+    "3か月後": {
+     "win_rate": 66.7,
+     "median": 2.79
+    },
+    "6か月後": {
+     "win_rate": 70.6,
+     "median": 5.23
+    },
+    "1年後": {
+     "win_rate": 76.6,
+     "median": 11.24
+    }
+   },
+   "latest_event": "2026-12-10"
+  },
+  {
+   "id": "spx_drop3",
+   "group": "drop",
+   "title": "S&P500が1日で3%以上下がった日",
+   "condition": "1日で3%以上の下落",
+   "name": "S&P500",
+   "n": 58,
+   "data_from": "1970-01-02",
+   "data_until": "2026-12-17",
+   "summary": {
+    "翌日": {
+     "n": 58,
+     "mean": -0.12,
+     "median": 0.4,
+     "win_rate": 63.8,
+     "best": 6.92,
+     "worst": -20.47
+    },
+    "1週間後": {
+     "n": 58,
+     "mean": 0.06,
+     "median": 0.05,
+     "win_rate": 50.0,
+     "best": 7.07,
+     "worst": -12.2
+    },
+    "1か月後": {
+     "n": 58,
+     "mean": 0.39,
+     "median": 0.45,
+     "win_rate": 55.2,
+     "best": 12.67,
+     "worst": -24.13
+    },
+    "3か月後": {
+     "n": 57,
+     "mean": 3.94,
+     "median": 6.12,
+     "win_rate": 70.2,
+     "best": 21.13,
+     "worst": -25.71
+    },
+    "6か月後": {
+     "n": 57,
+     "mean": 7.64,
+     "median": 6.42,
+     "win_rate": 73.7,
+     "best": 34.98,
+     "worst": -41.09
+    },
+    "1年後": {
+     "n": 57,
+     "mean": 13.97,
+     "median": 16.65,
+     "win_rate": 75.4,
+     "best": 56.25,
+     "worst": -37.74
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.9,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 56.4,
+     "median": 0.29
+    },
+    "1か月後": {
+     "win_rate": 61.4,
+     "median": 1.11
+    },
+    "3か月後": {
+     "win_rate": 66.7,
+     "median": 2.79
+    },
+    "6か月後": {
+     "win_rate": 70.6,
+     "median": 5.23
+    },
+    "1年後": {
+     "win_rate": 76.6,
+     "median": 11.24
+    }
+   },
+   "latest_event": "2026-11-05"
+  },
+  {
+   "id": "n225_dd10",
+   "group": "drawdown",
+   "title": "日経平均が52週高値から10%下がった日",
+   "condition": "52週高値から10%の下落",
+   "name": "日経平均",
+   "n": 66,
+   "data_from": "1970-01-05",
+   "data_until": "2026-12-18",
+   "summary": {
+    "翌日": {
+     "n": 66,
+     "mean": 0.14,
+     "median": 0.41,
+     "win_rate": 59.1,
+     "best": 9.3,
+     "worst": -10.55
+    },
+    "1週間後": {
+     "n": 66,
+     "mean": -0.15,
+     "median": 0.11,
+     "win_rate": 50.0,
+     "best": 6.57,
+     "worst": -11.39
+    },
+    "1か月後": {
+     "n": 66,
+     "mean": 0.62,
+     "median": 0.74,
+     "win_rate": 60.6,
+     "best": 19.35,
+     "worst": -11.13
+    },
+    "3か月後": {
+     "n": 66,
+     "mean": 2.98,
+     "median": 3.87,
+     "win_rate": 65.2,
+     "best": 24.52,
+     "worst": -11.72
+    },
+    "6か月後": {
+     "n": 65,
+     "mean": 5.1,
+     "median": 3.7,
+     "win_rate": 66.2,
+     "best": 48.09,
+     "worst": -30.74
+    },
+    "1年後": {
+     "n": 64,
+     "mean": 14.18,
+     "median": 10.52,
+     "win_rate": 68.8,
+     "best": 99.03,
+     "worst": -28.72
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.2,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 54.7,
+     "median": 0.27
+    },
+    "1か月後": {
+     "win_rate": 58.1,
+     "median": 0.95
+    },
+    "3か月後": {
+     "win_rate": 60.5,
+     "median": 2.27
+    },
+    "6か月後": {
+     "win_rate": 61.4,
+     "median": 3.8
+    },
+    "1年後": {
+     "win_rate": 65.1,
+     "median": 8.73
+    }
+   },
+   "latest_event": "2026-07-17",
+   "recovery": {
+    "n": 66,
+    "recovered": 65,
+    "not_yet": 1,
+    "median_days": 162,
+    "within_3m": 18.2,
+    "within_1y": 62.1
+   }
+  },
+  {
+   "id": "n225_dd20",
+   "group": "drawdown",
+   "title": "日経平均が52週高値から20%下がった日",
+   "condition": "52週高値から20%の下落",
+   "name": "日経平均",
+   "n": 40,
+   "data_from": "1970-01-05",
+   "data_until": "2026-12-18",
+   "summary": {
+    "翌日": {
+     "n": 40,
+     "mean": 0.46,
+     "median": 0.6,
+     "win_rate": 57.5,
+     "best": 10.23,
+     "worst": -6.08
+    },
+    "1週間後": {
+     "n": 40,
+     "mean": 1.27,
+     "median": 0.57,
+     "win_rate": 60.0,
+     "best": 15.18,
+     "worst": -11.8
+    },
+    "1か月後": {
+     "n": 40,
+     "mean": 2.15,
+     "median": 1.27,
+     "win_rate": 60.0,
+     "best": 20.45,
+     "worst": -10.29
+    },
+    "3か月後": {
+     "n": 39,
+     "mean": 1.94,
+     "median": 1.4,
+     "win_rate": 51.3,
+     "best": 27.47,
+     "worst": -24.17
+    },
+    "6か月後": {
+     "n": 39,
+     "mean": 4.42,
+     "median": 5.89,
+     "win_rate": 59.0,
+     "best": 56.02,
+     "worst": -28.16
+    },
+    "1年後": {
+     "n": 39,
+     "mean": 6.98,
+     "median": 10.77,
+     "win_rate": 56.4,
+     "best": 87.8,
+     "worst": -43.24
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.2,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 54.7,
+     "median": 0.27
+    },
+    "1か月後": {
+     "win_rate": 58.1,
+     "median": 0.95
+    },
+    "3か月後": {
+     "win_rate": 60.5,
+     "median": 2.27
+    },
+    "6か月後": {
+     "win_rate": 61.4,
+     "median": 3.8
+    },
+    "1年後": {
+     "win_rate": 65.1,
+     "median": 8.73
+    }
+   },
+   "latest_event": "2026-11-06",
+   "recovery": {
+    "n": 40,
+    "recovered": 39,
+    "not_yet": 1,
+    "median_days": 425,
+    "within_3m": 0.0,
+    "within_1y": 25.0
+   }
+  },
+  {
+   "id": "spx_dd10",
+   "group": "drawdown",
+   "title": "S&P500が52週高値から10%下がった日",
+   "condition": "52週高値から10%の下落",
+   "name": "S&P500",
+   "n": 43,
+   "data_from": "1970-01-02",
+   "data_until": "2026-12-17",
+   "summary": {
+    "翌日": {
+     "n": 43,
+     "mean": 0.47,
+     "median": 0.25,
+     "win_rate": 62.8,
+     "best": 5.12,
+     "worst": -5.16
+    },
+    "1週間後": {
+     "n": 43,
+     "mean": 0.97,
+     "median": 0.82,
+     "win_rate": 60.5,
+     "best": 7.07,
+     "worst": -16.72
+    },
+    "1か月後": {
+     "n": 42,
+     "mean": 0.62,
+     "median": 1.16,
+     "win_rate": 57.1,
+     "best": 10.63,
+     "worst": -17.59
+    },
+    "3か月後": {
+     "n": 42,
+     "mean": 3.84,
+     "median": 4.09,
+     "win_rate": 71.4,
+     "best": 19.61,
+     "worst": -15.44
+    },
+    "6か月後": {
+     "n": 42,
+     "mean": 6.71,
+     "median": 10.13,
+     "win_rate": 73.8,
+     "best": 24.82,
+     "worst": -31.17
+    },
+    "1年後": {
+     "n": 42,
+     "mean": 9.33,
+     "median": 15.99,
+     "win_rate": 76.2,
+     "best": 41.67,
+     "worst": -39.47
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.9,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 56.4,
+     "median": 0.29
+    },
+    "1か月後": {
+     "win_rate": 61.4,
+     "median": 1.11
+    },
+    "3か月後": {
+     "win_rate": 66.7,
+     "median": 2.79
+    },
+    "6か月後": {
+     "win_rate": 70.6,
+     "median": 5.23
+    },
+    "1年後": {
+     "win_rate": 76.6,
+     "median": 11.24
+    }
+   },
+   "latest_event": "2026-11-20",
+   "recovery": {
+    "n": 43,
+    "recovered": 42,
+    "not_yet": 1,
+    "median_days": 126,
+    "within_3m": 18.6,
+    "within_1y": 69.8
+   }
+  },
+  {
+   "id": "spx_dd20",
+   "group": "drawdown",
+   "title": "S&P500が52週高値から20%下がった日",
+   "condition": "52週高値から20%の下落",
+   "name": "S&P500",
+   "n": 21,
+   "data_from": "1970-01-02",
+   "data_until": "2026-12-17",
+   "summary": {
+    "翌日": {
+     "n": 21,
+     "mean": 0.75,
+     "median": -0.19,
+     "win_rate": 47.6,
+     "best": 9.29,
+     "worst": -2.21
+    },
+    "1週間後": {
+     "n": 21,
+     "mean": 0.15,
+     "median": 0.05,
+     "win_rate": 57.1,
+     "best": 5.07,
+     "worst": -3.34
+    },
+    "1か月後": {
+     "n": 21,
+     "mean": 1.97,
+     "median": 1.41,
+     "win_rate": 76.2,
+     "best": 13.33,
+     "worst": -10.04
+    },
+    "3か月後": {
+     "n": 21,
+     "mean": 0.91,
+     "median": 0.84,
+     "win_rate": 61.9,
+     "best": 29.54,
+     "worst": -19.96
+    },
+    "6か月後": {
+     "n": 21,
+     "mean": 2.26,
+     "median": 3.76,
+     "win_rate": 57.1,
+     "best": 34.69,
+     "worst": -27.16
+    },
+    "1年後": {
+     "n": 21,
+     "mean": 11.26,
+     "median": 13.99,
+     "win_rate": 71.4,
+     "best": 58.96,
+     "worst": -29.08
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.9,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 56.4,
+     "median": 0.29
+    },
+    "1か月後": {
+     "win_rate": 61.4,
+     "median": 1.11
+    },
+    "3か月後": {
+     "win_rate": 66.7,
+     "median": 2.79
+    },
+    "6か月後": {
+     "win_rate": 70.6,
+     "median": 5.23
+    },
+    "1年後": {
+     "win_rate": 76.6,
+     "median": 11.24
+    }
+   },
+   "latest_event": "2022-12-19",
+   "recovery": {
+    "n": 21,
+    "recovered": 21,
+    "not_yet": 0,
+    "median_days": 402,
+    "within_3m": 4.8,
+    "within_1y": 23.8
+   }
+  },
+  {
+   "id": "vix30",
+   "group": "vix",
+   "title": "VIX（恐怖指数）が30を超えた日",
+   "condition": "VIXが30未満から30以上に上がった日",
+   "name": "S&P500",
+   "n": 55,
+   "data_from": "1970-01-02",
+   "data_until": "2026-12-17",
+   "summary": {
+    "翌日": {
+     "n": 55,
+     "mean": 0.21,
+     "median": 0.23,
+     "win_rate": 54.5,
+     "best": 5.12,
+     "worst": -5.97
+    },
+    "1週間後": {
+     "n": 55,
+     "mean": 1.31,
+     "median": 1.84,
+     "win_rate": 65.5,
+     "best": 7.07,
+     "worst": -9.32
+    },
+    "1か月後": {
+     "n": 54,
+     "mean": 2.13,
+     "median": 3.14,
+     "win_rate": 74.1,
+     "best": 13.71,
+     "worst": -16.32
+    },
+    "3か月後": {
+     "n": 54,
+     "mean": 5.14,
+     "median": 5.44,
+     "win_rate": 74.1,
+     "best": 19.22,
+     "worst": -26.24
+    },
+    "6か月後": {
+     "n": 54,
+     "mean": 9.03,
+     "median": 10.39,
+     "win_rate": 74.1,
+     "best": 25.24,
+     "worst": -34.76
+    },
+    "1年後": {
+     "n": 53,
+     "mean": 11.88,
+     "median": 16.95,
+     "win_rate": 71.7,
+     "best": 41.56,
+     "worst": -41.47
+    }
+   },
+   "baseline": {
+    "翌日": {
+     "win_rate": 52.9,
+     "median": 0.05
+    },
+    "1週間後": {
+     "win_rate": 56.4,
+     "median": 0.29
+    },
+    "1か月後": {
+     "win_rate": 61.4,
+     "median": 1.11
+    },
+    "3か月後": {
+     "win_rate": 66.7,
+     "median": 2.79
+    },
+    "6か月後": {
+     "win_rate": 70.6,
+     "median": 5.23
+    },
+    "1年後": {
+     "win_rate": 76.6,
+     "median": 11.24
+    }
+   },
+   "latest_event": "2026-11-20"
+  }
+ ],
+ "now": {
+  "n225": {
+   "date": "2026-12-18",
+   "close": 60482.35,
+   "pct": 1.2,
+   "dd52": -16.42,
+   "high52": 72366.34,
+   "high52_date": "2026-06-25"
+  },
+  "spx": {
+   "date": "2026-12-17",
+   "close": 7196.6,
+   "pct": 3.19,
+   "dd52": -7.96,
+   "high52": 7818.93,
+   "high52_date": "2026-10-06"
+  },
+  "vix": {
+   "date": "2026-12-18",
+   "close": 20.88,
+   "rank": 67.2
+  }
+ },
+ "vix_quantiles": [
+  9.14,
+  11.44,
+  12.18,
+  12.77,
+  13.36,
+  14.01,
+  14.74,
+  15.47,
+  16.15,
+  16.8,
+  17.6,
+  18.49,
+  19.44,
+  20.46,
+  21.49,
+  22.69,
+  24.17,
+  25.87,
+  28.5,
+  32.88,
+  82.69
+ ]
+}

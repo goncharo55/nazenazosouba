@@ -366,7 +366,8 @@ def _extra_css() -> str:
     import underwater_view
     import glossary_extra
     import related
-    return visuals.CSS + calendar_view.CSS + underwater_view.CSS + glossary_extra.CSS + related.CSS
+    import anxiety_view
+    return visuals.CSS + calendar_view.CSS + underwater_view.CSS + glossary_extra.CSS + related.CSS + anxiety_view.CSS
 
 
 def page_shell(title: str, body: str, description: str = "", standalone: bool = False,
@@ -458,6 +459,7 @@ def site_links() -> str:
     links = [("サイトについて", f"{SITE_ROOT}/about.html"), ("お問い合わせ", f"{SITE_ROOT}/contact.html"),
              ("プライバシーポリシー・免責事項", privacy_url()), ("過去の記事一覧", archive_url()),
              ("経済カレンダー", f"{SITE_ROOT}/calendar.html"), ("含み損メーター", f"{SITE_ROOT}/underwater.html"),
+             ("不安なときに見るページ", f"{SITE_ROOT}/anshin.html"),
              ("金融用語辞典", glossary_url())]
     html = " ／ ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in links)
     if YOUTUBE_URL:
@@ -475,6 +477,8 @@ def masthead(date_label: str, archive_url: str | None = None, glossary_url: str 
         nav_links.append(f'<a href="{esc(archive_url)}">過去の記事一覧</a>')
     if glossary_url and page != "glossary":
         nav_links.append(f'<a href="{esc(glossary_url)}">金融用語辞典</a>')
+    if page != "anshin" and (Path(__file__).parent / "data" / "anxiety.json").exists():
+        nav_links.append(f'<a href="{esc(SITE_ROOT)}/anshin.html">不安なときに</a>')
     if page != "underwater" and (Path(__file__).parent / "data" / "underwater_latest.json").exists():
         nav_links.append(f'<a href="{esc(SITE_ROOT)}/underwater.html">含み損メーター</a>')
     if page != "calendar":
@@ -707,6 +711,8 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
     movers_panels = group_movers(edition.get("movers", []))
     movers_html = "\n      ".join(render_movers_panel(p) for p in movers_panels.values())
     quiz_html = render_quiz(edition.get("quiz"), shuffle_seed=edition["edition_date"])
+    import anxiety_view
+    anx_html = (anxiety_view.block_html(edition) + anxiety_view.link_line_html()) if anxiety_view.available() else ""
 
     import related
     rel_eds = related.related_editions(edition, 5)
@@ -743,6 +749,7 @@ def build_edition_html(edition: dict, standalone: bool = True, as_index: bool = 
         {summary_html}
       </ul>
     </div>
+    {anx_html}
   </section>
 
   <section class="ticker-section">

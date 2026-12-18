@@ -118,6 +118,13 @@ def main():
     print("wrote", DOCS / "calendar.html", "and calendar.ics")
     info_urls = list(info_urls) + [render.SITE_PUBLIC_URL + "/calendar.html"]
 
+    # 不安なときに見るページ（データは anxiety.py が毎日作る。無ければ作らない）
+    import anxiety_view
+    if anxiety_view.available():
+        (DOCS / "anshin.html").write_text(anxiety_view.page_html(), encoding="utf-8")
+        info_urls.append(render.SITE_PUBLIC_URL + "/anshin.html")
+        print("wrote", DOCS / "anshin.html")
+
     # 含み損メーター（データは underwater.py が毎日作る。無ければ作らない）
     import underwater_view
     if underwater_view.available():
