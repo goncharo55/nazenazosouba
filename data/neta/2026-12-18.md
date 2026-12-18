@@ -2,7 +2,11 @@
 
 みんなが注目しているお金・経済の話題。**ここの数字や話はそのまま使わない**：記事・動画にするときは、マスタ（market_*.json）や一次情報（会社・官公庁の発表、報道）で確かめてから。
 
-## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：3語）
+## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：7語）
+- **格付け チェック 2027**（検索 500+・09:25〜09:25に上位）
+  - 2027年元日『格付けチェック』放送概要・豪華出演者が発表 初挑戦者多数・リベンジ組も【チーム分け一覧】（オリコン）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/e14cc055fead93447c54103188aa4b94fa42cca5
+  - 『格付けチェック』お正月SPの出演者解禁 GACKTが17回目の出場…個人87連勝の記録の行方は（au Webポータル）https://article.auone.jp/b37c2100-f196-4912-94e1-532c849997f4
+  - 正月恒例「格付け」に＝LOVE、坂本冬美、そしてGACKT（写真9枚 / コメントあり）（ナタリー）https://natalie.mu/music/news/703367
 - **epic games**（検索 200+・04:41〜04:41に上位）
   - 最大4人マルチ・荒廃世界復興シム『きみのまち サンドロック』24時間限定で無料配布中。定価5940円のゲーム（AUTOMATON）https://automaton-media.com/articles/newsjp/20261218-485774/
   - Epic Games Storeでホリデーセール（Falcom）https://www.falcom.co.jp/archives/252077
@@ -11,11 +15,23 @@
   - ウェルズ・ファーゴ、マイクロンテクノロジーの目標株価を39%引き下げ（Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース）https://jp.investing.com/news/stock-market-news/article-1793129
   - バンク・オブ・アメリカ：AI関連の設備投資は2027年後半に減速の可能性、半導体分野の3つの主要投資軸に注目（Moomoo）https://www.moomoo.com/ja/news/post/1007580848/bank-of-america-ai-capital-expenditure-growth-may-slow-in
   - 半導体株は底打ち目前か BofAが指摘する3条件（BeInCrypto）https://jp.beincrypto.com/chip-stocks-swing-bofa-sees-downside/
+- **マイクロン決算発表**（検索 200+・09:25〜09:25に上位）
+  - 伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月18日記）（株探）https://kabutan.jp/news/marketnews/?b=n202612180156
+  - 東証、続伸して始まり６万円回復（下野新聞社）https://www.shimotsuke.co.jp/articles/-/1480104
+  - １８日の東京株式市場見通し＝マイクロン決算反応や日銀会合を注視(ウエルスアドバイザー)（Yahoo!ファイナンス）https://finance.yahoo.co.jp/news/detail/7f3bafd8fbad1a97ac1da080212a00361f7d8572
+- **獣医師**（検索 200+・09:25〜09:25に上位）
+  - 福岡県職員の給与天引き会費から獣医師連盟に１１１万円寄付、元職員「県議から献金要求された」（読売新聞オンライン）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/263de0918496301c6fc270bd9db7f4f3e7230dd3
+  - 「長年の慣例でやっていた」福岡県職員が40年以上勤務中“無償”で会計業務 蔵内前議長が名誉会長の県獣医師会に（TBS NEWS DIG）https://newsdig.tbs.co.jp/articles/-/3163463
+  - 県獣医師会長が謝罪 「長年見直せなかった」（NHKニュース）https://news.web.nhk/newsweb/na/nd-20261217de93187
 - **アドリス・ガルシア**（検索 100+・04:41〜04:41に上位）
   - 巨人時代と別人…血管浮き出る“超人ボディ” 16億円男の去就はまさかの絶望的足踏み（Full-Count）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/44d5968cc6fcbf916072ed6647900e4d347fd885
   - 巨人時代と別人…血管浮き出る“超人ボディ” 16億円男の去就はまさかの絶望的足踏み（スポーツブル）https://sportsbull.jp/p/2476852/
   - 巨人時代と別人…血管浮き出る“超人ボディ” 16億円男の去就はまさかの絶望的足踏み（ライブドアニュース）https://news.livedoor.com/article/detail/33085946/
-- そのほかの急上昇（経済以外）：恵庭市 事故 速報、nhk紅白歌合戦、ノルウェーサーモン、濃霧、シークレットウォーズ、富川悠太、令和ロマン
+- **石川テレビ放送**（検索 100+・09:25〜09:25に上位）
+  - 蓮池透さん死去、７１歳…北朝鮮拉致被害者の薫さんの兄・家族会事務局長など務め早期帰国訴え続ける（読売新聞）https://www.yomiuri.co.jp/national/20261215-GYT1T00341/
+  - 蓮池さんは「熱い男だった」と横田さん（沖縄タイムス社）https://www.okinawatimes.co.jp/articles/-/1990035
+  - 蓮池透氏が告発していたホテルでの極秘会議　500万円で安明進氏に依頼した「北朝鮮再侵入作戦」（ｄメニューニュース）https://topics.smt.docomo.ne.jp/article/npn/nation/npn-300620244?page=4
+- そのほかの急上昇（経済以外）：恵庭市 事故 速報、nhk紅白歌合戦、ノルウェーサーモン、モーニングショー、asモナコ 対 リンカーン・レッド・インプスfc、濃霧、シークレットウォーズ、富川悠太、令和ロマン、パナシナイコス 対 ブライトン・アンド・ホーヴ・アルビオンfc、せいや、リーマン予想、ブラッサム 脚本
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：5件）
 - 12-17 80,425いいね［経済・マネー］マクドナルドのティロリミックス予告（話題：ティロリミックス告知） https://x.com/i/status/2133328821038297493
