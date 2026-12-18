@@ -45,5 +45,25 @@
   ],
   "headline": "日経平均が6日連続で上昇した後は？",
   "until": "2026-12-03"
+ },
+ {
+  "id": "2026-12-10_corr_CLF_GSPC",
+  "kind": "corr",
+  "tickers": [
+   "CL=F",
+   "^GSPC"
+  ],
+  "headline": "原油WTIとS&P500、いま連動している？",
+  "until": "2026-12-10"
+ },
+ {
+  "id": "2026-12-17_event_GSPC_N225_m2",
+  "kind": "event",
+  "tickers": [
+   "^GSPC",
+   "^N225"
+  ],
+  "headline": "S&P500が1日で2.5%以上下落した日に、日経平均を買っていたら？",
+  "until": "2026-12-17"
  }
 ]
