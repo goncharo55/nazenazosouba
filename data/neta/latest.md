@@ -2,13 +2,25 @@
 
 みんなが注目しているお金・経済の話題。**ここの数字や話はそのまま使わない**：記事・動画にするときは、マスタ（market_*.json）や一次情報（会社・官公庁の発表、報道）で確かめてから。
 
-## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：2語）
+## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：5語）
 - **ミニストップ クリスマスケーキ**（検索 500+・02:39〜02:39に上位）
   - 【画像】ミニストップの約1000円クリスマスケーキ、今日発売⇨「味のレベル高い」「ベストな大きさ」（ハフポスト）https://www.huffingtonpost.jp/entry/story_jp_6b247665e4b0b676eb4b609c
   - ミニストップ、400円台クリスマスケーキが話題⇨「安いのに美味しい」「買わないわけがない！」（ハフポスト日本版）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/9a0347b17cc8ca8a42cdd05ca1ce185e7b8ae753
   - 【2026年12月】今週発売! ミニストップの新作5商品まとめてご紹介（au Webポータル）https://article.auone.jp/97eec772-76e6-42cb-9b8d-7d22604033d8
+- **株価**（検索 500+・13:56〜13:56に上位）
+  - 簗氏が国会に出席 農相辞任後2カ月ぶり（下野新聞社）https://www.shimotsuke.co.jp/articles/-/1480638
+  - 来週の株式相場に向けて＝日経平均６万円回復、日米利上げは徐々に打ち止め意識か（株探）https://kabutan.jp/news/marketnews/?b=n202612181199
+  - 読売３３３終値、３０４円高の５万１０７４円…２日連続で上昇（読売新聞オンライン）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/e476a5c5461126b8fb2c6a59784e5a476de166c8
 - **投資**（検索 200+・06:52〜06:52に上位）
-- そのほかの急上昇（経済以外）：陸上自衛隊 東千歳駐屯地、レッチェ 対 インテル、mers、バズリズム、gemini helium、紀平梨花、go、ロックアウト、アメリカ 中国、中華人民共和国、大腸、航空自衛隊、瀬戸康史、オールナイトニッポン、playstation.blog、青の花 器の森、収入、google finance
+- **anthropic**（検索 200+・13:56〜13:56に上位）
+  - Anthropic soars 12% to close above $2 trillion market cap for the first time（CNBC）https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html
+  - Anthropic market cap tops $2 trillion as stock soars to record high（Yahoo Finance）https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html
+  - Anthropic’s $83 IPO fast-tracks Nasdaq-100 entry as Micron invests $1B（Rich Picks Daily）https://richtv.io/news/anthropics-83-ipo-fast-tracks-nasdaq-100-entry-as-micron-invests-1b
+- **雫香**（検索 100+・13:56〜13:56に上位）
+  - 小島瑠璃子「2900円朝食」をグルメYouTuberが100点満点中8点評価！ 「全くテンション上がらん」と一刀両断したワケ（Yahoo!ニュース）https://news.yahoo.co.jp/articles/19e4ceb0c97f32a1f32b23563c8a3acb84415253
+  - 「居酒屋の突き出しのハズレ」一度消えた元バラエティ女王（32）プロデュースの“2900円朝食”を人気YouTuberが酷評…前日予約で全時間帯に空きも（au Webポータル）https://article.auone.jp/62016bd6-eae1-4db1-8a15-10dda736e76f
+  - 小島瑠璃子の2900円朝食 人気YouTuberが辛口レビュー (2026年12月18日掲載)（ライブドアニュース）https://news.livedoor.com/topics/detail/33093188/
+- そのほかの急上昇（経済以外）：吉田麻也、陸上自衛隊 東千歳駐屯地、名古屋 対 広島、水戸 対 fc東京、レッチェ 対 インテル、長崎 対 浦和、mers、バズリズム、gemini helium、紀平梨花、go、ロックアウト、アメリカ 中国、中華人民共和国、大腸、航空自衛隊、田口麗斗、アーマードミュウツー ポケモンgo、瀬戸康史、オールナイトニッポン、playstation.blog、青の花 器の森、収入、google finance、斎藤新
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：5件）
 - 12-17 80,425いいね［経済・マネー］マクドナルドのティロリミックス予告（話題：ティロリミックス告知） https://x.com/i/status/2133328821038297493

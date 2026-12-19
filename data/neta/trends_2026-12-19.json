@@ -444,6 +444,236 @@
    ],
    "first_seen": "06:52",
    "last_seen": "06:52"
+  },
+  "長崎 対 浦和": {
+   "word": "長崎 対 浦和",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "【12月19日】V・ファーレン長崎vs浦和レッズのテレビ放送・ネット配信予定・視聴方法｜明治安田J1リーグ",
+     "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/nagasaki-urawa-j1-md20-livestreaming-20261219/1m7fpz4iv0zir1oq20hes03v2e",
+     "source": "DAZN"
+    },
+    {
+     "title": "2026/27明治安田J1リーグ第20節 vs V・ファーレン長崎 試合情報",
+     "url": "https://www.urawa-reds.co.jp/topteamtopics/9030645.html",
+     "source": "浦和レッズ"
+    },
+    {
+     "title": "【26-27.J1第20節 長崎対浦和】プレビュー～サイドで止め、背後を突き、リスタートを跳ね返す。白星で冬へ。ホームで齊藤体制初勝利を～",
+     "url": "https://www4.targma.jp/nagasaki/2026/12/18/post41728/",
+     "source": "タグマ！"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "雫香": {
+   "word": "雫香",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "小島瑠璃子「2900円朝食」をグルメYouTuberが100点満点中8点評価！ 「全くテンション上がらん」と一刀両断したワケ",
+     "url": "https://news.yahoo.co.jp/articles/19e4ceb0c97f32a1f32b23563c8a3acb84415253",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "「居酒屋の突き出しのハズレ」一度消えた元バラエティ女王（32）プロデュースの“2900円朝食”を人気YouTuberが酷評…前日予約で全時間帯に空きも",
+     "url": "https://article.auone.jp/62016bd6-eae1-4db1-8a15-10dda736e76f",
+     "source": "au Webポータル"
+    },
+    {
+     "title": "小島瑠璃子の2900円朝食 人気YouTuberが辛口レビュー (2026年12月18日掲載)",
+     "url": "https://news.livedoor.com/topics/detail/33093188/",
+     "source": "ライブドアニュース"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "田口麗斗": {
+   "word": "田口麗斗",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "ヤクルト戦力外の田口麗斗がレンジャーズとマイナー契約へ メジャー昇格なら今永昇太と共闘（スポーツ報知）",
+     "url": "https://news.yahoo.co.jp/articles/7243813039c03618ca4d3bdc854c4a55377dd488",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "田口麗斗がレンジャーズとマイナー契約 ヤクルト戦力外もプエルトリコWLで猛アピール",
+     "url": "https://www.sponichi.co.jp/baseball/news/2026/12/19/kiji/20261219s00001007126000c.html",
+     "source": "スポニチ Sponichi Annex"
+    },
+    {
+     "title": "ヤクルト戦力外も…異国の地で躍動する31歳左腕 鷹育成も、日本人投手が独占する「4/5」",
+     "url": "https://sportsbull.jp/p/2476756/",
+     "source": "スポーツブル"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "株価": {
+   "word": "株価",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "簗氏が国会に出席 農相辞任後2カ月ぶり",
+     "url": "https://www.shimotsuke.co.jp/articles/-/1480638",
+     "source": "下野新聞社"
+    },
+    {
+     "title": "来週の株式相場に向けて＝日経平均６万円回復、日米利上げは徐々に打ち止め意識か",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612181199",
+     "source": "株探"
+    },
+    {
+     "title": "読売３３３終値、３０４円高の５万１０７４円…２日連続で上昇（読売新聞オンライン）",
+     "url": "https://news.yahoo.co.jp/articles/e476a5c5461126b8fb2c6a59784e5a476de166c8",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "anthropic": {
+   "word": "anthropic",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+     "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Anthropic’s $83 IPO fast-tracks Nasdaq-100 entry as Micron invests $1B",
+     "url": "https://richtv.io/news/anthropics-83-ipo-fast-tracks-nasdaq-100-entry-as-micron-invests-1b",
+     "source": "Rich Picks Daily"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "名古屋 対 広島": {
+   "word": "名古屋 対 広島",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "グランパスの”鉄人”、連続先発出場がストップ MF稲垣祥、ベンチメンバーにも入らず 2024年から積み上げた「84」ついに…",
+     "url": "https://news.yahoo.co.jp/articles/b26371ff4069d3ba1e42e82f3a007ea7a74f73ba",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "2026/27明治安田Ｊ１リーグ 第20節 サンフレッチェ広島戦 チケット完売のお知らせ",
+     "url": "https://nagoya-grampus.jp/news/pressrelease/2026/1219202627-20-1.php",
+     "source": "名古屋グランパス公式サイト"
+    },
+    {
+     "title": "12月19日名古屋戦の展望 ミシャサッカーとの激突 主導権争いに注目【サンフレ 森﨑浩司の熱紫線】",
+     "url": "https://www.chugoku-np.co.jp/articles/-/942062",
+     "source": "中国新聞デジタル"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "水戸 対 fc東京": {
+   "word": "水戸 対 fc東京",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "J1は年内最後の戦いへ、12〜18位の7クラブが勝ち点4差の大混戦 千葉とC大阪が直接対決、10戦未勝利の最下位福岡は清水と激突（フットボールチャンネル）",
+     "url": "https://news.yahoo.co.jp/articles/cda4a96d30081488c9421bf66076985e6ba5280a",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【12月19日】水戸ホーリーホックvsFC東京のテレビ放送・ネット配信予定・視聴方法｜明治安田J1リーグ",
+     "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/mito-fctokyo-j1-md20-livestreaming-20261219/ugbgpp5p3knc1ubc1w57u0c1m",
+     "source": "DAZN"
+    },
+    {
+     "title": "12/19(土)水戸戦グッズ売店出店のお知らせ",
+     "url": "https://www.fctokyo.co.jp/news/details/345500/",
+     "source": "FC東京オフィシャルホームページ"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "アーマードミュウツー ポケモンgo": {
+   "word": "アーマードミュウツー ポケモンgo",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "【最強】メガミュウツーXYのフル強化を完了させるチャンス / アメXLのためにアーマードミュウツーは現地で周回すべし【ポケモンGO】",
+     "url": "https://getnews.jp/archives/3762016",
+     "source": "ガジェット通信"
+    },
+    {
+     "title": "【ポケモンGO最新情報】ダイマックスイーブイ登場！アーマードミュウツー復刻＆12月19日コピーレイドデイの注意点まとめ",
+     "url": "https://www.mmoexp.com/News/pok%C3%A9mon-go-latest-news-dynamax-eevee-arrives-armored-mewtwo-returns-key-details-for-the-december-19-copy-raid-day.html",
+     "source": "MMOexp"
+    },
+    {
+     "title": "アーマードミュウツーは3名以上集まらないと勝てない / サイコブレイク個体を複数匹確保しておこう【ポケモンGO】",
+     "url": "https://getnews.jp/archives/3762262",
+     "source": "ガジェット通信"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "斎藤新": {
+   "word": "斎藤新",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "斎藤新が中京3Rで入線後に落馬 19日の中京は7鞍すべて乗り替わり 20日はGⅠに騎乗予定（東スポ競馬）",
+     "url": "https://news.yahoo.co.jp/articles/c1e600eee44e8132e5bb95440a89b22beb5e26eb",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "斎藤新騎手が中京3Rで入線後に落馬負傷 4R以降の全7鞍で乗り替わりに 朝日杯FSはロンドンガーズに騎乗予定",
+     "url": "https://news.netkeiba.com/?pid=news_view&no=352595",
+     "source": "netkeiba"
+    },
+    {
+     "title": "【栗東・斎藤新騎手】１９日は中京で９鞍に騎乗 １２Ｒのモンシークは「いい馬って感じです。昇級でもやれそうです」",
+     "url": "https://umatoku.hochi.co.jp/articles/20261218-OHT1T51278.html",
+     "source": "馬トク"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
+  },
+  "吉田麻也": {
+   "word": "吉田麻也",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "吉田麻也 V・ファーレン長崎加入",
+     "url": "https://news.yahoo.co.jp/pickup/6606795",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "吉田麻也 - J1長崎が吉田麻也を獲得 元日本代表主将のDF - 写真・画像(1/1)",
+     "url": "https://www.nishinippon.co.jp/image/1114836/",
+     "source": "西日本新聞me"
+    },
+    {
+     "title": "元代表キャプテン吉田麻也、新天地は故郷のクラブ！V・ファーレン長崎に電撃加入｜Jリーグ",
+     "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/2026-12-19-jleague-nagasaki-yoshida-maya/hggn9772i18xz3yk7shgzhb9",
+     "source": "DAZN"
+    }
+   ],
+   "first_seen": "13:56",
+   "last_seen": "13:56"
   }
  }
 }
