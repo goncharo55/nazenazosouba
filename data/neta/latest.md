@@ -7,7 +7,7 @@
   - 『ワンピース』衝撃の最新話1ページ先行公開（オリコンニュース）https://www.oricon.co.jp/news/2500678/full/
   - 2026年の最後の掲載 ワンピース1202話 チョイ見せ！感想・考察【週刊少年ジャンプ新年3・4合併号掲載】（人鳥日記）https://skypenguin.net/2026/12/18/post-180938/
   - 『ワンピース』衝撃の最新話1ページ先行公開（ライブドアニュース）https://news.livedoor.com/article/detail/33091743/
-- そのほかの急上昇（経済以外）：arsenal vs man utd、リール サッカー、後藤啓介、al-nassr vs al kholood、ウニオン・ベルリン 対 ホッフェンハイム、epl、arsenal đấu với man utd、アル・ナスル 対 アル・ホロード・クラブ、coach
+- そのほかの急上昇（経済以外）：ローカル路線バス乗り継ぎの旅、arsenal vs man utd、リール サッカー、アーセナルfc 対 マンu、後藤啓介、al-nassr vs al kholood、宇野昌磨、スパイファミリー、パンチ 君、朝倉未来、ウニオン・ベルリン 対 ホッフェンハイム、epl、arsenal đấu với man utd、アル・ナスル 対 アル・ホロード・クラブ、coach、新幹線、yahoo!、psv 対 ズウォレ、千と千尋の神隠し 舞台
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：5件）
 - 12-19 51,363いいね［政治］技能実習生と112億円の負担を問う投稿 https://x.com/i/status/2133927417941250363
