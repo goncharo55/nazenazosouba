@@ -198,6 +198,188 @@
    ],
    "first_seen": "07:30",
    "last_seen": "07:30"
+  },
+  "ウマ 娘 メンテナンス": {
+   "word": "ウマ 娘 メンテナンス",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "「ウマ娘」2週間で緊急AWS移行、間に合うのか？ 見えてきたシステム移行の難しさ：今更聞けないお金とビジネス（1/3 ページ）",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/19/news014.html",
+     "source": "ITmedia"
+    },
+    {
+     "title": "Cygames、『ウマ娘』は予定通り12月23日のサービス再開へ 連携パスワード・シリアルコードを無効化 アプリアップデートも",
+     "url": "https://gamebiz.jp/news/437074",
+     "source": "gamebiz【ゲームビズ】"
+    },
+    {
+     "title": "「グラブル」緊急メンテに伴う大規模な補填内容発表。「勲章400」や「ヒヒ3個」などがトレンド入り（GAME Watch）",
+     "url": "https://news.yahoo.co.jp/articles/f062768b97a1adf4d0ec9835648ccce6a48e5f18",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "mersコロナウイルス": {
+   "word": "mersコロナウイルス",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+     "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "A deadly coronavirus has resurfaced in China. Here's what to know",
+     "url": "https://www.axios.com/2026/12/21/china-mers-virus-cases-who",
+     "source": "Axios"
+    },
+    {
+     "title": "Health officials race for answers over fatal camel virus outbreak in China",
+     "url": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/",
+     "source": "The Telegraph"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "映画ちいかわ 人魚の島のひみつ": {
+   "word": "映画ちいかわ 人魚の島のひみつ",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "「映画ちいかわ」入場特典第13～17弾が明らかに！コマフィルム、アクリルスタンド、新たなチャームミニフィギュアを配布",
+     "url": "https://eiga.com/news/20261222/35/",
+     "source": "映画.com"
+    },
+    {
+     "title": "【報知映画賞】「ちいかわ」がアニメ作品賞、プロデューサーがナガノの深いコミットに感謝",
+     "url": "https://natalie.mu/eiga/news/703998",
+     "source": "ナタリー"
+    },
+    {
+     "title": "画像・写真 | 南田南弁護士（芦田愛菜）誕生日のスペシャル映像に反響 残り2話「なんかもう泣ける」「ロス決定です」 14枚目",
+     "url": "https://www.oricon.co.jp/news/2501354/photo/14/",
+     "source": "オリコンニュース"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "習慣": {
+   "word": "習慣",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "長生きしたければ｢セルフレジ｣より｢有人レジ｣…食事･運動･睡眠以上に寿命に効く｢お金のかからない習慣｣",
+     "url": "https://news.yahoo.co.jp/articles/9df169e410c7073dfb57a0b8339abd2624fc473a",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "長生きしたければ｢セルフレジ｣より｢有人レジ｣…食事･運動･睡眠以上に寿命に効く｢お金のかからない習慣｣",
+     "url": "https://newspicks.com/news/18165033/?ref=education&tabKey=C%3A5",
+     "source": "NewsPicks"
+    },
+    {
+     "title": "長生きしたければ｢セルフレジ｣より｢有人レジ｣…食事･運動･睡眠以上に寿命に効く｢お金のかからない習慣｣",
+     "url": "https://news.infoseek.co.jp/article/president_124691/",
+     "source": "Infoseek"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "2026年イスラエルとアメリカ合衆国によるイラン攻撃": {
+   "word": "2026年イスラエルとアメリカ合衆国によるイラン攻撃",
+   "traffic": "100+",
+   "news": [],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "関本賢太郎": {
+   "word": "関本賢太郎",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "元阪神・関本賢太郎氏が投資トラブルについて謝罪と釈明「大きな損失を負わせてしまった」マネジャーだったＡ氏の紹介が発端「一緒に仕事をしてきた人を疑うことはなかった」被害総額２５０億円規模と報道（スポーツ報知）",
+     "url": "https://news.yahoo.co.jp/articles/b343f7a796b19f1c492c066a5f1e9b3c34d021dc",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "活動自粛中の阪神ＯＢ関本賢太郎氏が会見「紹介した方々に大きな損失を負わせた」黒髪＆黒スーツで８カ月ぶりに公の場へ 冒頭で１０秒頭下げる",
+     "url": "https://sportsbull.jp/p/2479220/",
+     "source": "スポーツブル"
+    },
+    {
+     "title": "元阪神の関本賢太郎氏、自身も3300万円投資も…差し引き2400万円は「戻ってきていない」",
+     "url": "https://www.nikkansports.com/baseball/news/202612220001017.html",
+     "source": "日刊スポーツ"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "受信料": {
+   "word": "受信料",
+   "traffic": "500+",
+   "news": [],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "佐藤哲夫": {
+   "word": "佐藤哲夫",
+   "traffic": "200+",
+   "news": [],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "こども性暴力防止法": {
+   "word": "こども性暴力防止法",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "性犯罪歴確認の「日本版ＤＢＳ」稼働延期、郵送通知で代替…「本人限定受取郵便」を活用（読売新聞オンライン）",
+     "url": "https://news.yahoo.co.jp/articles/edd4f0927d77441568b5cb27481af11e4e997ea1",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "「こども性暴力防止法」の施行まであと3日 おむつ替え・着替えの“当たり前”を見直す保育の中でできる性教育BOOKを専門家と共同制作",
+     "url": "https://www.ehime-np.co.jp/article/prtimes116678",
+     "source": "愛媛新聞"
+    },
+    {
+     "title": "｢判断に迷いそう｣ 保育現場で戸惑いの声も… 子どもに接する場での性暴力を防ぐ｢こども性暴力防止法｣ 12月25日施行",
+     "url": "https://topics.smt.docomo.ne.jp/article/hicbc/nation/hicbc-3168578",
+     "source": "ｄメニューニュース"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
+  },
+  "軽自動車": {
+   "word": "軽自動車",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "【画像ギャラリー】軽自動車初の「強ハイブリッド」を投入！ 2027年春登場の新型車への期待が膨らむ!!",
+     "url": "https://bestcarweb.jp/images/1703941/",
+     "source": "bestcarweb.jp"
+    },
+    {
+     "title": "ダイハツ、軽自動車初「本格HV」27年春発売 EVとの価格差が普及左右",
+     "url": "https://www.nikkei.com/article/DGXZQOUF1662C0W6A211C2000000/",
+     "source": "日本経済新聞"
+    },
+    {
+     "title": "ダイハツ、軽自動車用シリーズ方式ハイブリッドシステム「e-SMART HYBRID」を2027年春ごろ発売予定の新モデルに搭載へ",
+     "url": "https://car.watch.impress.co.jp/docs/news/2166782.html",
+     "source": "Car Watch"
+    }
+   ],
+   "first_seen": "15:33",
+   "last_seen": "15:33"
   }
  }
 }
