@@ -428,6 +428,236 @@
    ],
    "first_seen": "10:21",
    "last_seen": "10:21"
+  },
+  "パルクール": {
+   "word": "パルクール",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "佐藤惇の経歴 写真の専門学校を離れてパルクールの指導者に、SASUKEで13大会連続1stステージ突破の「令和の忍者」",
+     "url": "https://mediadogs.jp/2026/12/24/sato-jun-sasuke-profile/",
+     "source": "https://mediadogs.jp/"
+    },
+    {
+     "title": "広島競輪場で「アーバンスポーツフェス」 BMXやパルクールなど9種目",
+     "url": "https://hiroshima.keizai.biz/headline/4781/",
+     "source": "広島経済新聞"
+    },
+    {
+     "title": "エスカレーターの手すりで指を走らせる“あの遊び”がリズムアクションに。「フィンガーパルクール」，Steamストアページを公開",
+     "url": "https://www.4gamer.net/games/068/G106861/20261219010/",
+     "source": "4Gamer.net"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "海上保安庁": {
+   "word": "海上保安庁",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "海保 不正受給疑いで152人告発",
+     "url": "https://news.yahoo.co.jp/pickup/6607462",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "【速報】海保、日当不正受給の船長152人刑事告発",
+     "url": "https://www.47news.jp/15427356.html",
+     "source": "47NEWS"
+    },
+    {
+     "title": "海上保安庁の「航海日当不正」懲戒処分した船長ら152人を刑事告発",
+     "url": "https://news.tv-asahi.co.jp/news_society/articles/000557715.html",
+     "source": "テレ朝NEWS"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "全日本 フィギュア 2026": {
+   "word": "全日本 フィギュア 2026",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "【フィギュア】島田麻央は１９番滑走、中井亜美は２７番 千葉百音は２９番…全日本選手権女子ＳＰ滑走順（スポーツ報知）",
+     "url": "https://news.yahoo.co.jp/articles/fc33e0292fec1b74a4fcebac1fa4be9c189ec0d9",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "全日本フィギュア、２５日開幕",
+     "url": "https://sendai.keizai.biz/gpnews/1780178/",
+     "source": "仙台経済新聞"
+    },
+    {
+     "title": "【全日本選手権からモニター試験】新サービス「Figure365プレミアム」始動",
+     "url": "https://www.nikkansports.com/premium/sports/figure/news/202612220001240.html",
+     "source": "日刊スポーツ"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "テレビ番組表": {
+   "word": "テレビ番組表",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "テレ朝、年末年始のラインアップ発表「相棒」元日SPに及川光博、「ザワつく！」に水谷豊＆趣里親子",
+     "url": "https://www.tvguide.or.jp/news/news-5527670/",
+     "source": "TVガイドWeb"
+    },
+    {
+     "title": "テレ朝、年末年始ラインナップ公開 レジェンド番組が集結【番組内容・スケジュール一覧】（オリコン）",
+     "url": "https://news.yahoo.co.jp/articles/4be5f1e37fbcf8c4ce826eb80cc255479e1022ed",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "山形新聞×PR TIMES",
+     "url": "https://www.yamagata-np.jp/prtimes/index_pr.php?id=c140544_r203",
+     "source": "山形新聞"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "テレビ番組": {
+   "word": "テレビ番組",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "全地上波テレビ局のネット同時配信、2040年までに　NHK受信料にも言及――総務省会合 - ITmedia Mobile",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/22/news094.html",
+     "source": "ITmedia"
+    },
+    {
+     "title": "「NHK受信料を払わないといけない？」地上波番組の“ネット配信”案が波紋、国民が不安視する公共放送の行方",
+     "url": "https://news.yahoo.co.jp/articles/37468a280a1239124001ce607a9a033ab9f7302d",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "全テレビ番組のネット配信構想 揺れる地方局「ビジネスモデル崩壊」",
+     "url": "https://www.asahi.com/articles/ASVDQ3CXDVDQUQIP03BM.html",
+     "source": "朝日新聞"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "grセリカ": {
+   "word": "grセリカ",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "トヨタ、「セリカ」のWRC参戦車を東京オートサロン2027で世界初公開",
+     "url": "https://car.watch.impress.co.jp/docs/news/2167695.html",
+     "source": "Car Watch"
+    },
+    {
+     "title": "GAZOO Racing、東京オートサロン2027に出展",
+     "url": "https://toyotagazooracing.com/jp/pressrelease/2026/1224-01/",
+     "source": "GAZOO Racing"
+    },
+    {
+     "title": "新型セリカ登場を明言! トヨタが新型「GR Celica Rally1」を東京オートサロンで世界初公開と公式発表",
+     "url": "https://bestcarweb.jp/tokyo-autosalon/1706159",
+     "source": "ベストカーWeb"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "クロスfm": {
+   "word": "クロスfm",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "堀江貴文氏が会長 北九州のラジオ局に勧告 フリーランス法違反",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261224de96967",
+     "source": "NHKニュース"
+    },
+    {
+     "title": "ラジオ局がフリーランスに違法行為、公取委が勧告 会長は堀江貴文氏 [福岡県]",
+     "url": "https://www.asahi.com/articles/ASVDS0TM3VDSTIPE00YM.html",
+     "source": "朝日新聞"
+    },
+    {
+     "title": "ラジオ局「CROSS FM」に公正取引委がフリーランス法違反で勧告 一方的に報酬20％減額”買いたたき行為” 福岡県北九州市",
+     "url": "https://news.yahoo.co.jp/articles/ece8c765726af956da685061b414db377a8286e8",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "小瀧望": {
+   "word": "小瀧望",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "【コメント全文】元WEST.藤井流星&小瀧望 新ユニット「TWiiNE」電撃結成！“2人で1つ”思い（スポニチアネックス）",
+     "url": "https://news.yahoo.co.jp/articles/5e80190ef97b615a6b724629212e70002067d3e7",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "元WEST.の藤井流星＆小瀧望、新ユニット・TWiiNE（ツイン）結成「アイドル像に今一度向き合いたい」　来年横アリで2日間イベントも【コメントあり】",
+     "url": "https://topics.smt.docomo.ne.jp/article/oricon/entertainment/oricon-2502220",
+     "source": "ｄメニューニュース"
+    },
+    {
+     "title": "元WEST.藤井流星＆小瀧望が新ユニット「TWiiNE」結成、初イベントは横浜アリーナで（コメントあり）",
+     "url": "https://natalie.mu/music/news/704677",
+     "source": "ナタリー"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "メイショウタバル": {
+   "word": "メイショウタバル",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "【有馬記念】「オグリキャップと同じとこじゃん！」武豊メイショウタバルの８番枠にファン大興奮（日刊スポーツ）",
+     "url": "https://news.yahoo.co.jp/articles/cfe394a5ac3a04fbfa62098182f442d51e2a5628",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "武豊騎手「一度は達成しておきたい」G1コンプリートよりもっと大切なことは…「本当はオンユアマークスの…」",
+     "url": "https://news.netkeiba.com/?pid=news_view&no=353222",
+     "source": "netkeiba"
+    },
+    {
+     "title": "【有馬記念 GⅠ予想ドキュメント◎への道】前走はナーバスな印象があったメイショウタバル 今回はどうなのか 増本記者が迫った",
+     "url": "https://www.sanspo.com/race/article/general/20261224-EJXFOQFSU5MWBII4H2SGCMS2GM/?outputType=theme_arima-kinen",
+     "source": "サンスポ"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
+  },
+  "ドナルド・トランプ": {
+   "word": "ドナルド・トランプ",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "アドテストなどＡＩ・半導体関連株は堅調、米中の貿易休戦の延長で安心感も",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612240627",
+     "source": "株探"
+    },
+    {
+     "title": "「全面対立避けたい」トランプ政権の思惑か 米中「貿易休戦」来年7月まで6カ月延長合意 議会は先端半導体の輸出規制強化 中国は対抗措置を警告（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.yahoo.co.jp/articles/3a00e171d02f3ae3b900f7746a287b8cebd89add",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "レアアース関連株が大幅安、米時間外取引で 米中が貿易休戦を延長",
+     "url": "https://www.nikkei.com/article/DGXZQOFL240670U6A221C2000000/",
+     "source": "日本経済新聞"
+    }
+   ],
+   "first_seen": "19:06",
+   "last_seen": "19:06"
   }
  }
 }
