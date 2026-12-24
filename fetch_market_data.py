@@ -117,6 +117,28 @@ def streak_info(closes: pd.Series) -> dict:
     return {"streak_days": n, "streak_dir": "up" if up else "down", "prev_run_days": prev_run, "phrase": phrase}
 
 
+def fill_from_master(site_t: str, s: pd.Series, target: date, days: int = 15) -> pd.Series:
+    """Yahooの日足から途中の営業日が抜けることがある（12/22のTOPIX、12/23の日経平均）。抜けたまま計算すると
+    2日前と比べた騰落率になるので、保存済みの market_*.json にある終値で埋める。"""
+    known = {}
+    for i in range(days, 0, -1):
+        f = BASE / "data" / f"market_{target - timedelta(days=i)}.json"
+        if not f.exists():
+            continue
+        m = json.loads(f.read_text(encoding="utf-8"))
+        for x in (m.get("indices") or []) + (m.get("extras") or []):
+            if x.get("ticker") == site_t and x.get("session_date"):
+                known[date.fromisoformat(x["session_date"])] = float(x["value_text"].replace(",", ""))
+    first = s.index[0]
+    add = {d: v for d, v in known.items() if d not in s.index and first < d < target}
+    # 株式分割などで水準が変わっているときは混ぜない
+    add = {d: v for d, v in add.items() if 0.7 < v / float(s[s.index < d].iloc[-1]) < 1.4}
+    if not add:
+        return s
+    print(f"[fetch] {site_t}: 抜けていた日を保存済みの値で補完 {sorted(map(str, add))}", file=sys.stderr)
+    return pd.concat([s, pd.Series(add)]).sort_index()
+
+
 def pick_session(s: pd.Series, target: date, kind: str):
     """区分ごとの規則で、対象日の記事が使うべき最終セッション(date)を返す。"""
     # 当日分を含めない: 米欧（日本時間16時はまだ取引前/取引中）。それ以外は当日分まで含める
@@ -134,7 +156,10 @@ def build_indices(target: date, live: bool, hist: dict, now: datetime, errors: l
     for site_t, yf_t, name, unit, kind in spec:
         s = hist.get(yf_t)
         if s is None:
-            s = hist[yf_t] = fetch_history(yf_t, target)
+            s = fetch_history(yf_t, target)
+            if len(s) and kind != "24H":
+                s = fill_from_master(site_t, s, target)
+            hist[yf_t] = s
         cand = pick_session(s, target, kind) if len(s) else s
         if len(cand) < 2:
             errors.append(f"{site_t}: データ取得失敗")

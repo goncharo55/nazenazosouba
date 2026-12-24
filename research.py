@@ -117,6 +117,28 @@ def add_recovery(target: pd.Series, rows: list) -> dict:
     return out
 
 
+def run_yearend(b: pd.Series) -> dict:
+    """毎年12/24（休みならその前の取引日）の終値から、その年の最後の取引日・翌年1月の5営業日目まで。平常時は同じくらいの日数を持った場合。"""
+    idx = list(b.index); rows = []
+    for y in range(idx[0].year, idx[-1].year):
+        pos = [i for i, d in enumerate(idx) if d.year == y and (d.month, d.day) <= (12, 24)]
+        end = [i for i, d in enumerate(idx) if d.year == y]
+        nxt = [i for i, d in enumerate(idx) if d.year == y + 1]
+        if not pos or len(nxt) < 5:
+            continue
+        i0 = pos[-1]; v = float(b.iloc[i0])
+        rows.append({"date": str(idx[i0]), "base_date": str(idx[i0]), "days": end[-1] - i0,
+                     "大納会まで": round(float(b.iloc[end[-1]]) / v * 100 - 100, 2),
+                     "1月5日目まで": round(float(b.iloc[nxt[4]]) / v * 100 - 100, 2)})
+    n = round(float(np.mean([r["days"] for r in rows])))
+    summary, base = {}, {}
+    for lab, k in (("大納会まで", n), ("1月5日目まで", n + 5)):
+        x = np.array([r[lab] for r in rows]); f = (b.shift(-k) / b * 100 - 100).dropna()
+        summary[lab] = {"n": len(x), "mean": round(float(x.mean()), 2), "win_rate": round(float((x > 0).mean() * 100), 1), "best": float(x.max()), "worst": float(x.min())}
+        base[lab] = {"mean": round(float(f.mean()), 2), "win_rate": round(float((f > 0).mean() * 100), 1), "days": k}
+    return {"events": rows, "summary": summary, "baseline": base}
+
+
 def pick_dates(mask: pd.Series, gap: int) -> list:
     """条件を満たす日。同じ局面を何度も数えないよう、前の該当日から gap 営業日以内は飛ばす。"""
     out, last = [], -10**9
@@ -205,7 +227,7 @@ def recent_dups(kind: str, tickers: list, until: str, weeks: int = RECENT_WEEKS,
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--id", required=True)
-    ap.add_argument("--kind", choices=["event", "streak", "corr", "season"], default="event")
+    ap.add_argument("--kind", choices=["event", "streak", "corr", "season", "yearend"], default="event")
     ap.add_argument("--ticker", required=True)
     ap.add_argument("--name", required=True)
     ap.add_argument("--target"); ap.add_argument("--target-name")
@@ -256,6 +278,10 @@ def main():
         res = run_corr(A, B, a.window)
         cond = f"{a.window}営業日の相関"
         headline = f"{a.name}と{tname}、いま連動している？"
+    elif a.kind == "yearend":
+        res = run_yearend(A)
+        cond = "12月24日から年末年始"
+        headline = f"{a.name}に「年末ラリー」はある？"
     else:
         res = run_season(A)
         cond = "月ごとの成績"
@@ -290,7 +316,7 @@ def save(out, a, tickers, headline):
 def report(res, a):
     if "summary" in res:
         print(f"  該当 {len(res['events'])}回")
-        for label, _ in HORIZONS:
+        for label in res["summary"]:
             s, bl = res["summary"].get(label), res["baseline"][label]
             if s:
                 print(f"  {label:<6} 平均{s['mean']:+6.2f}% 上がった確率{s['win_rate']:5.1f}% (n={s['n']}) | 平常時 {bl['mean']:+5.2f}% {bl['win_rate']:.1f}%")

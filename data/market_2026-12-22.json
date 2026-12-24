@@ -34,14 +34,14 @@
       "value_text": "412.30",
       "unit": "円",
       "asof": "12/22 東証引け",
-      "delta": 8.0,
-      "pct": 1.98,
+      "delta": 1.2,
+      "pct": 0.29,
       "session_date": "2026-12-22",
       "streak": {
-        "streak_days": 3,
+        "streak_days": 4,
         "streak_dir": "up",
         "prev_run_days": 2,
-        "phrase": "3日続伸"
+        "phrase": "4日続伸"
       },
       "is_1y_high": false,
       "is_1y_low": false,
