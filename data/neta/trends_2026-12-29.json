@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-29",
+ "words": {
+  "渋滞情報": {
+   "word": "渋滞情報",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "神戸淡路鳴門自動車道で通行止め解除 27日未明、降雪の影響で12時間規制|社会",
+     "url": "http://www.kobe-np.co.jp/news/society/202612/0021177733.shtml",
+     "source": "神戸新聞"
+    },
+    {
+     "title": "神戸淡路鳴門自動車道で渋滞 北淡IC付近から【28日21時50分時点】",
+     "url": "https://www.topics.or.jp/articles/-/1549718",
+     "source": "徳島新聞デジタル"
+    },
+    {
+     "title": "【大雪】神戸淡路鳴門道・阪和道・関空自動車道で通行止め（２６日午後６時半時点）",
+     "url": "https://www.asahi.co.jp/webnews/pages/abc_64384.html",
+     "source": "ABCテレビ"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "北海道日本ハムファイターズ": {
+   "word": "北海道日本ハムファイターズ",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "北海道日本ハムファイターズとともに思い出をカタチにする体験を創出",
+     "url": "https://article.auone.jp/ec20fd95-2f66-4011-aec1-ef3344c3af3c",
+     "source": "au Webポータル"
+    },
+    {
+     "title": "北海道日本ハムファイターズとともに思い出をカタチにする体験を創出",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122366073",
+     "source": "千葉テレビ放送株式会社"
+    },
+    {
+     "title": "伊藤大海「道産子代表として挑戦」 カブス移籍、エスコンでファンに決意：まなぶんデジタル by 北海道新聞",
+     "url": "https://www.hokkaido-np.co.jp/article/1431360/",
+     "source": "北海道新聞デジタル"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "中日ドラゴンズ": {
+   "word": "中日ドラゴンズ",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "トライアウト45人中30人が去就決定！現役続行は19人、前ロッテの強打者が日立製作所へ（高校野球ドットコム）",
+     "url": "https://news.yahoo.co.jp/articles/e156829e26ace6f2bc1245bc59db30aa2fdc196e",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "トライアウト45人中30人が去就決定！現役続行は19人、前ロッテの強打者が日立製作所へ｜記事一覧",
+     "url": "https://www.hb-nippon.com/articles/19831",
+     "source": "高校野球ドットコム"
+    },
+    {
+     "title": "元中日・石垣雅海が「ご報告」",
+     "url": "https://dnomotoke.com/archives/20261228210053/",
+     "source": "ドラ要素＠のもとけ"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "実写": {
+   "word": "実写",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "笑ゥせぇるすまん＞令和版実写ドラマがきょうから放送 ロバート秋山が喪黒福造に（MANTANWEB）",
+     "url": "https://news.yahoo.co.jp/articles/61ef6229be10093d2434fe46a7136c261acdf25a",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "テレビの変化？ 放送より先に配信番組で公開の狙いとは… 『笑ゥせぇるすまん』『池の水ぜんぶ抜く大作戦』も テレ東に聞いた",
+     "url": "https://mainichi.jp/articles/20261228/orc/00m/200/142000c",
+     "source": "毎日新聞"
+    },
+    {
+     "title": "秋山竜次主演「笑ゥせぇるすまん」3夜連続地上波放送 ゲストに千葉雄大＆中川大志ら",
+     "url": "https://www.asahi.com/and/entertainment/17169195",
+     "source": "朝日新聞"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "高速道路 渋滞": {
+   "word": "高速道路 渋滞",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "【12月29日(火)】九州道の宮原SA付近で最大10キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本",
+     "url": "https://news.yahoo.co.jp/articles/f42317087a6b3006d4f945d3b23e7dad491be8d2",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "年末年始の高速道路の渋滞予測",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3187343",
+     "source": "TBS NEWS DIG"
+    },
+    {
+     "title": "高速道路が雪で通行止めも…年末年始の高速道路渋滞ピークは30日と1月2日 新幹線下りのピークは東海道新幹線が29日、東北新幹線などは30日",
+     "url": "https://news.ntv.co.jp/category/society/b876c7736a8c473e8f474743b5000692",
+     "source": "日テレNEWS NNN"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "イオン 薬屋のひとりごと": {
+   "word": "イオン 薬屋のひとりごと",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "ワークマンがTVアニメ版「薬屋のひとりごと」とのコラボウォレットショルダーを発売：Mobile Weekly Top10 - ITmedia Mobile",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/26/news014.html",
+     "source": "ITmedia"
+    },
+    {
+     "title": "【イオン限定】『薬屋のひとりごと』パーカから雑貨まで、1月1日に発売！（アニメージュプラス）",
+     "url": "https://news.yahoo.co.jp/articles/af5a2117dde30d6e3a8ffcbef3d94165d81f6888",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "「薬屋のひとりごと」猫猫と壬氏の印象的な目元がプルオーバーに！馬閃や羅半もデザインしたパーカなどイオン限定グッズが登場",
+     "url": "https://topics.smt.docomo.ne.jp/article/insidegames/trend/insidegames-193457?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
+     "source": "ｄメニューニュース"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "天気予報 年末年始 雪": {
+   "word": "天気予報 年末年始 雪",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "29日・30日は北海道～北陸で雪による道路への影響度大 1月1日は関東や九州も(気象予報士 青山 亜紀子)",
+     "url": "https://tenki.jp/forecaster/a_aoyama/2026/12/29/41811.html",
+     "source": "tenki.jp"
+    },
+    {
+     "title": "週間天気予報 元日は低気圧で全国的に荒天 2日(土)から真冬の寒さ",
+     "url": "https://weathernews.jp/news/202612/290031/",
+     "source": "ウェザーニュース"
+    },
+    {
+     "title": "年明けは強い冬型の気圧配置で大雪のおそれ 最新の情報確認を",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261228de99076",
+     "source": "NHKニュース"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "田中美久": {
+   "word": "田中美久",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "【実際の投稿】「デカ過ぎんだろ…」元HKT48の25歳女優・田中美久、永野芽郁のライバル『キャバ嬢』谷間、ファン大絶賛「指名したい！！！」",
+     "url": "https://www.chunichi.co.jp/article/1358673",
+     "source": "中日新聞Web"
+    },
+    {
+     "title": "「この子、すごいわ。。。」田中美久「国宝級」美バスト大放出！曲線美ファンにうっとり",
+     "url": "https://www.nikkansports.com/entertainment/news/202612230001439.html",
+     "source": "日刊スポーツ"
+    },
+    {
+     "title": "圧巻の大容量ボリューミー　寝転んでむにゅっ＆バックからぷるるん　田中美久「ヤンジャン」登場",
+     "url": "https://topics.smt.docomo.ne.jp/article/yorozoonews/entertainment/yorozoonews-17165418",
+     "source": "ｄメニューニュース"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "朝マック": {
+   "word": "朝マック",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "夫婦で久しぶりの朝マックへ⇒夫がトイレから戻ると…トレーの“まさかの光景”に「ありがたい」「さすがです」",
+     "url": "https://www.hotosena.com/article/15563230/",
+     "source": "www.hotosena.com"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  },
+  "ニューヨーク・タイムズ": {
+   "word": "ニューヨーク・タイムズ",
+   "traffic": "100+",
+   "news": [
+    {
+     "title": "NYタイムズ 日本が米国に譲歩と報道",
+     "url": "https://www.afpbb.com/articles/-/3669413",
+     "source": "AFPBB News"
+    },
+    {
+     "title": "米国務省　駐留経費負担「同盟へ投資」　総額は触れず｜四国新聞WEB朝刊",
+     "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122800000011000",
+     "source": "四国新聞"
+    },
+    {
+     "title": "在日米軍駐留経費「思いやり予算」約6割増は妥当か 韓国との比較で考える日本の負担 #エキスパートトピ",
+     "url": "https://news.yahoo.co.jp/expert/articles/683d53bedf1c6ddc8f89d24dabde7b7af33fd9d2",
+     "source": "Yahoo!ニュース"
+    }
+   ],
+   "first_seen": "07:18",
+   "last_seen": "07:18"
+  }
+ }
+}
