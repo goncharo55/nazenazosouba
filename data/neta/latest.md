@@ -11,7 +11,7 @@
   - Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more（CNBC）https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html
   - Biggest stock movers Tuesday: AVAH, LZM, IONQ（Seeking Alpha）https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions
   - IonQ's path to the S&P MidCap 400 began as a 2015 spinout（qz.com）https://qz.com/how-ionq-went-from-a-2015-lab-spinout-to-the-sp-midcap-400
-- そのほかの急上昇（経済以外）：四千頭身、新型ムーヴ、パンチ、移籍、中川安奈、ジャンポケ太田、板倉、ゼンデイヤ
+- そのほかの急上昇（経済以外）：四千頭身、新型ムーヴ、パンチ、移籍、トッテナム 対 ブライトン・アンド・ホーヴ・アルビオンfc、岩田絵里奈、中川安奈、ジャンポケ太田、板倉、辻 希美、リブート ドラマ、野球、anthony davis、ゼンデイヤ、歌舞伎町、ビッグ、探偵はbarにいる 映画、グッドモーニング
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：3件）
 - 12-29 44,040いいね［その他］5000円という価格設定への疑問 https://x.com/i/status/2137664432444760500
