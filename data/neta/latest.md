@@ -2,16 +2,20 @@
 
 みんなが注目しているお金・経済の話題。**ここの数字や話はそのまま使わない**：記事・動画にするときは、マスタ（market_*.json）や一次情報（会社・官公庁の発表、報道）で確かめてから。
 
-## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：2語）
+## Googleで急に検索が増えた言葉（お金・経済に関係しそうなもの：3語）
 - **佐川急便**（検索 200+・06:14〜06:14に上位）
   - 佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に（ビジネス＋IT）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/cbc3d4eb2c1282d3a57b5d916c25b9d452a39813
   - 佐川急便が1月1日から値上げ！ 平均13.8％の運賃改定、荷物を送る料金はいくら変わる？（DXマガジン）https://dxmagazine.jp/news/953129/
   - 佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に（ビジネス+IT）https://www.sbbit.jp/article/cont1/189790
+- **岡山学芸館高校サッカー**（検索 200+・15:01〜15:01に上位）
+  - 切り絵の御朱印、月替わりで頒布 白龍神社（群馬・伊勢崎市）（上毛新聞電子版）https://www.jomo-news.co.jp/articles/gallery/1097257
+  - 【高校サッカー】優勝経験校がぶつかる注目の一戦、鮮やかなミドルが試合を決める（読売新聞オンライン）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/44086eb920865ad03c7a9879b2c46dde805e4e4f
+  - 2大会ぶりの優勝めざした前橋育英が初戦で敗退 全国高校サッカー [群馬県]（朝日新聞）https://www.asahi.com/articles/ASVDY42RZVDYUHNB00FM.html
 - **金融資産**（検索 100+・06:14〜06:14に上位）
   - 純金融資産5000万円以上1億円未満の「準富裕層」は何世帯に1世帯？2年で78万5000世帯増えて400万世帯台に。5つの階層の一覧表も（LIMO）（Yahoo!ニュース）https://news.yahoo.co.jp/articles/d0f3d5b13720fdd4d4ccf1490c318d8f2f020adb
   - 【富裕層は純金融資産1億円以上】世帯年収952万円以上の貯蓄は平均2878万円、負債を引くと「1543万円」。年収別の内訳は？（LIMO | くらしとお金の経済メディア）https://finance.limo.media/articles/1514
   - 何人に一人が資産1億円？暮らしのリアルと資産1億円への道筋を検証（www.abvmucet25.co.in）https://www.abvmucet25.co.in/profile-income/shisan1okuennanninnihitorifuyuusou-14628/
-- そのほかの急上昇（経済以外）：プレミアリーグ、熊沢清治町長、戦闘機、イプスウィッチ 対 チェルシー、chizaram ezenwata、premier league、man utd đấu với sunderland、大橋秀行
+- そのほかの急上昇（経済以外）：プレミアリーグ、熊沢清治町長、最 優秀 選手、戦闘機、イプスウィッチ 対 チェルシー、山本アーセン、佐賀東サッカー、chizaram ezenwata、premier league、松坂大輔、jr北海道 運休、ヒカキン、麻生太郎、埼玉パナソニックワイルドナイツ、星稜高校サッカー、man utd đấu với sunderland、大橋秀行
 
 ## Xで話題のお金の話（PosTopic・直近3日、いいね順：4件）
 - 12-29 44,040いいね［その他］5000円という価格設定への疑問 https://x.com/i/status/2137664432444760500
